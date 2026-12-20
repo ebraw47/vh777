@@ -1,155 +1,129 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import DownloadButton from '@/components/DownloadButton';
+import ActionPair from '@/components/ActionPair';
 import FaqList from '@/components/FaqList';
 import ScreenshotGallery from '@/components/ScreenshotGallery';
 import {
   APP_OS,
-  APP_SIZE,
   APP_VERSION,
   BRAND_NAME,
+  DOWNLOAD_APP_URL,
   HOME_LOGO_PATH,
   LOGO_PATH,
+  ROUTES,
   SITE_DOMAIN,
   SITE_URL,
 } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'GoGame Pakistan Free Download Official APK 2026',
+    absolute: 'VH777 APK Download Pakistan 2026',
   },
   description:
-    'Download GoGame APK for Pakistan. Slots, cards, crash & sports, 7-day check-in rewards, JazzCash & EasyPaisa deposits and withdrawals. Official guide on gogame-pk.pk.',
+    'VH777 Game APK download for Pakistan. Slots, cards, fishing, mini games and sports, with EasyPaisa QR, JazzCash and PK wallet deposits and withdrawals. Guide on vh777.org.pk.',
   keywords: [
-    'GoGame',
-    'GoGame APK',
-    'GoGame download',
-    'Go Game Pakistan',
-    'GoGame JazzCash',
-    'GoGame EasyPaisa',
-    'GoGame login',
-    'GoGame bonus',
-    'gogame-pk.pk',
-    'GoGame 2026',
+    'vh777',
+    'VH777',
+    'VH777 game',
+    'VH777 APK',
+    'VH777 download',
+    'VH777 Pakistan',
+    'VH777 login',
+    'VH777 register',
+    'vh777.org.pk',
   ],
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: 'GoGame Pakistan Free Download Official APK 2026',
+    title: 'VH777 APK Download Pakistan 2026',
     description:
-      "Pakistan's GoGame gaming APK — slots, cards, VIP & check-in rewards, JazzCash & EasyPaisa.",
+      'VH777 Game guide for Pakistan: download, register, login, deposit and withdraw in PKR.',
     url: SITE_URL,
     siteName: BRAND_NAME,
-    locale: 'en_US',
+    locale: 'en_PK',
     type: 'website',
     images: [
       {
         url: `${SITE_URL}/feature/og-image.webp`,
-        width: 512,
-        height: 512,
-        alt: 'GoGame - Official Gaming APK Pakistan',
+        width: 1200,
+        height: 630,
+        alt: 'VH777 APK Download Pakistan',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GoGame Pakistan Free Download Official APK 2026',
-    description: 'Download GoGame APK — casino games, check-in rewards, JazzCash & EasyPaisa.',
+    title: 'VH777 APK Download Pakistan 2026',
+    description: 'Download VH777 and follow the Pakistan register, deposit and withdraw guide.',
     images: [`${SITE_URL}/feature/og-image.webp`],
   },
 };
 
 const appInfo = [
-  { label: 'App Name', value: 'GoGame' },
-  { label: 'Category', value: 'Slots, Cards, Crash, Sports' },
-  { label: 'Size', value: APP_SIZE },
-  { label: 'Latest Version', value: APP_VERSION },
-  { label: 'Required OS', value: APP_OS },
-  { label: 'Update', value: '2026' },
-  { label: 'Language', value: 'English, Urdu' },
-  { label: 'Payments', value: 'JazzCash, EasyPaisa, Bank' },
-  { label: 'Price', value: 'Free' },
+  { label: 'App Name', value: 'VH777 Game' },
+  { label: 'Also searched as', value: 'vh777, VH 777, VH777 APK' },
+  { label: 'Category', value: 'Slots, Cards, Mini Games, Fishing, Lottery, Sports' },
+  { label: 'Version', value: APP_VERSION },
+  { label: 'Android', value: APP_OS },
+  { label: 'iPhone', value: 'Add to Home Screen from Safari' },
+  { label: 'Language', value: 'English (in-app language switch)' },
+  { label: 'Deposit methods', value: 'EasyPaisa QR, JazzCash, PK wallet' },
+  { label: 'Withdraw methods', value: 'EasyPaisa, JazzCash, PKpay, Bank (PKR)' },
+  { label: 'Deposit range shown', value: 'Rs 100 to Rs 50,000' },
+  { label: 'Price', value: 'Free to download' },
+  { label: 'Age', value: '18+ only' },
 ];
 
 const screenshots = [
-  { src: '/gogame-lobby-v2.webp', alt: 'GoGame home lobby with games', title: 'Lobby' },
-  { src: '/gogame-deposit.webp', alt: 'GoGame deposit JazzCash EasyPaisa', title: 'Deposit' },
-  { src: '/gogame-support.webp', alt: 'GoGame message center support', title: 'Support' },
-  { src: '/gogame-vip.webp', alt: 'GoGame VIP and help centre', title: 'VIP & Help' },
-  { src: '/gogame-bonus-v2.webp', alt: 'GoGame lobby promotions', title: 'Promos' },
-];
-
-const features = [
-  {
-    title: 'One Lobby for Hot Games',
-    text: 'Open Hot, Mini Games, Slots, Poker, and sports-style markets from a single Android lobby built for quick sessions on mid-range phones.',
-  },
-  {
-    title: 'JazzCash, EasyPaisa & Bank',
-    text: 'Fund and cash out with wallets Pakistani players already use. Confirm the on-screen number, save your TID, and never share your PIN.',
-  },
-  {
-    title: '7-Day Check-in & First Deposit',
-    text: 'Login streaks and first-deposit boosts appear when offers are active — read wagering rules before you treat bonus funds as cash.',
-  },
-  {
-    title: 'VIP, Promo & Invite Tools',
-    text: 'Climb VIP tasks, open Promo for campaigns, and use Invite to share your referral link when friends register and stay active.',
-  },
-  {
-    title: '24/7 Message Center',
-    text: 'Use in-app Support, News, and Help Centre for deposit or cashout questions — prefer official chat over random WhatsApp numbers.',
-  },
-  {
-    title: 'Lightweight Android Install',
-    text: `Compact APK (${APP_SIZE}) for ${APP_OS}. Download only from ${SITE_DOMAIN} to avoid fake copies.`,
-  },
+  { src: '/VH777-game-menu.webp', alt: 'VH777 lobby menu with slots, cards, fishing and sports', title: 'Lobby menu' },
+  { src: '/VH777-game-deposit.webp', alt: 'VH777 deposit screen with EasyPaisa QR, JazzCash and PK wallet', title: 'Deposit' },
+  { src: '/VH777-game-register.webp', alt: 'VH777 register screen with phone number and password', title: 'Register' },
+  { src: '/VH777-game-login.webp', alt: 'VH777 login screen with phone or profile and password', title: 'Login' },
+  { src: '/VH777-game-withdrawal.webp', alt: 'VH777 withdrawal screen showing turnover before cashout', title: 'Withdraw' },
+  { src: '/VH777-game-lucky-wheel.webp', alt: 'VH777 mission lucky wheel and lucky points', title: 'Lucky wheel' },
+  { src: '/VH777-game-message-center.webp', alt: 'VH777 message center and 24/7 customer service', title: 'Support' },
 ];
 
 const faqs = [
   {
-    q: 'Is GoGame free to download?',
-    a: `Yes. The APK is free from ${SITE_DOMAIN}. Always use the official download button so you avoid modified or fake copies.`,
+    q: 'What is VH777?',
+    a: 'VH777, also searched as vh777 or VH777 Game, is a mobile gaming lobby used in Pakistan for slots, cards, mini games, fishing, lottery-style titles and sports. Players register with a phone number or profile, then manage a PKR balance.',
   },
   {
-    q: 'How do I deposit money on GoGame?',
-    a: 'Open Deposit, choose JazzCash or EasyPaisa, select the amount, complete payment, then submit the correct TID when asked. See our deposit guide for EasyPaisa steps.',
+    q: 'How do I download the VH777 APK?',
+    a: `Open ${SITE_DOMAIN}, use the download button, install the Android package if your phone asks for permission, then register or log in. iPhone users add VH777 to the Home Screen from Safari. Full steps are on the download page.`,
   },
   {
-    q: 'Recharge successful but money not credited?',
-    a: '1) Log in and check transaction records to confirm the recharge shows as successful. 2) Wait at least 15 minutes, then refresh your balance. 3) If it is still missing, contact customer service with the transaction ID, time, amount, and proof (SMS, receipt, or bank screenshot).',
+    q: 'How do I register on VH777?',
+    a: 'Open Register, enter your phone number or profile, set and confirm a password, confirm you are 18 or older, and submit. A referral link can attach an invitation when you open the app for the first time.',
   },
   {
-    q: 'How to withdraw cash?',
-    a: "Open Cashout / Withdraw, enter the correct receiving account details (JazzCash, EasyPaisa, or bank in your own name), and submit. Never pay a private “release fee.”",
+    q: 'How do I log in to VH777?',
+    a: 'Open Login, enter the phone number or profile and password, then tap Login. Use Forgot Password on the same screen if you cannot sign in. Google quick login is also shown on the login panel.',
   },
   {
-    q: 'What is the requirement to reload and cash out?',
-    a: 'After you reload (deposit), you need to generate valid bets in the games. A cashout can only be completed after the review for that order is passed.',
+    q: 'How do I deposit money in VH777?',
+    a: 'Log in, open Deposit, choose EasyPaisa QR, JazzCash or PK wallet, pick an amount, and complete the payment shown in the app. The deposit screen currently shows a range of Rs 100 to Rs 50,000. Confirm the live limits before you pay.',
   },
   {
-    q: 'How is Performance calculated?',
-    a: 'Performance refers to a player’s valid bets in the game. For example, if you referred 1 player and they have 1000 valid bets, that contributes 1000 Performance to you.',
+    q: 'How do I withdraw from VH777?',
+    a: 'Set a withdrawal password, add a receiving account in your own name, check that withdrawable balance and remaining turnover allow a cashout, then submit the request. The withdraw screen says betting tasks must be completed first, and valid-bet calculation can take about 10 minutes.',
   },
   {
-    q: 'Where can I check my Performance level?',
-    a: "Go to Referral and open Performance to check your Performance level. You can also open My Commission to see collectable commissions and settlement history.",
+    q: 'Is VH777 free to download?',
+    a: 'Yes. Downloading and registering does not require a fee. Real-money play is optional and can result in loss. Bonuses shown in the app are promotional and follow the rules on that offer.',
   },
   {
-    q: 'Where can I share the referral code?',
-    a: "Tap Referral in the lobby. Your exclusive QR code and referral link are at the bottom — save the image and share it.",
+    q: 'Is VH777 on Google Play or the App Store?',
+    a: 'VH777 is distributed outside the main app stores. Android users install an APK from a trusted link. iPhone users follow the in-browser Add to Home Screen steps. Avoid modified APK files.',
   },
   {
-    q: 'How to become an agent?',
-    a: 'Scan the QR code or open the referral link in a browser. Download the game and register, then use your exclusive QR code or referral link to invite others.',
+    q: 'What should I do if a VH777 deposit is not credited?',
+    a: 'Confirm the wallet payment succeeded, wait and refresh the balance, then contact in-app Customer Service with the amount, time, method and transaction proof. Never send a second payment to a private number.',
   },
   {
-    q: 'Is GoGame available on iPhone or PC?',
-    a: 'Primary install is Android APK. Some players open the mobile web lobby in a browser; on PC use an Android emulator — see our PC guide.',
-  },
-  {
-    q: 'Is GoGame safe and legal in Pakistan?',
-    a: 'Download only from trusted sources, never share OTP/PIN, and play 18+. Online gaming rules in Pakistan can be complex — treat play as entertainment and check current local guidance.',
+    q: 'Is VH777 legal in Pakistan?',
+    a: 'Online real-money gaming in Pakistan is restricted, and rules can change. This site is an independent guide, not a licence. Adults should check current local rules, treat play as entertainment, and never use money needed for living costs.',
   },
 ];
 
@@ -164,33 +138,26 @@ export default function HomePage() {
         url: SITE_URL,
         logo: `${SITE_URL}${LOGO_PATH}`,
         description:
-          'GoGame official Pakistan APK guide — slots, cards, check-in rewards, JazzCash & EasyPaisa.',
+          'VH777 Pakistan guide for APK download, register, login, deposits and withdrawals.',
         areaServed: { '@type': 'Country', name: 'Pakistan', alternateName: 'PK' },
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'customer support',
-          url: `${SITE_URL}/contact-us`,
-          areaServed: 'PK',
-          availableLanguage: ['English', 'Urdu'],
-        },
       },
       {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
         name: BRAND_NAME,
+        alternateName: ['vh777', 'VH777 Game', 'VH 777'],
         publisher: { '@id': `${SITE_URL}/#organization` },
         inLanguage: ['en', 'ur'],
       },
       {
         '@type': 'SoftwareApplication',
-        name: BRAND_NAME,
-        operatingSystem: APP_OS,
+        name: 'VH777 Game',
+        operatingSystem: 'Android, iOS web app',
         applicationCategory: 'GameApplication',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'PKR' },
-        downloadUrl: `${SITE_URL}/download-gogame`,
+        downloadUrl: `${SITE_URL}${ROUTES.download}`,
         softwareVersion: APP_VERSION,
-        fileSize: APP_SIZE,
         image: `${SITE_URL}${LOGO_PATH}`,
         author: { '@id': `${SITE_URL}/#organization` },
       },
@@ -212,63 +179,81 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      {/* Hero — brand first */}
-      <section className="relative py-10 md:py-16 px-4 overflow-visible">
+      <section className="relative overflow-visible px-3 pb-10 pt-3 md:px-6 md:pb-14 md:pt-5">
         <div
-          className="absolute inset-0 opacity-40 pointer-events-none"
+          className="relative overflow-hidden rounded-[1.75rem] border border-line bg-secondary shadow-[0_12px_40px_rgba(27,31,26,0.08)] md:rounded-[2.25rem]"
           style={{
             background:
-              'radial-gradient(ellipse at 70% 20%, rgba(168,230,58,0.16), transparent 55%), radial-gradient(ellipse at 10% 80%, rgba(34,120,50,0.14), transparent 50%)',
+              'linear-gradient(135deg, #ffffff 0%, #f7fbef 48%, #eef8df 100%)',
           }}
-        />
-        <div className="container mx-auto relative">
-          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
-            <div className="flex-1 text-center lg:text-left">
-              <h1 className="mb-4 flex justify-center lg:justify-start">
-                <Image
-                  src={HOME_LOGO_PATH}
-                  alt="GoGame"
-                  width={520}
-                  height={195}
-                  className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto"
-                  priority
-                  unoptimized
-                />
+        >
+          <div
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                'radial-gradient(ellipse at 82% 28%, rgba(140,255,42,0.22), transparent 46%), radial-gradient(ellipse at 8% 90%, rgba(47, 125, 10, 0.08), transparent 50%)',
+            }}
+          />
+          <div className="container relative mx-auto grid items-center gap-5 px-5 py-6 md:gap-8 md:px-10 md:py-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10 lg:py-14">
+            <div className="order-2 max-w-2xl lg:order-1">
+              <h1 className="text-ink">
+                <span className="block text-5xl font-extrabold tracking-tight sm:text-6xl md:text-7xl">
+                  VH777
+                </span>
+                <span className="mt-2 block text-2xl font-bold leading-tight sm:mt-3 sm:text-3xl md:text-4xl">
+                  APK Download Pakistan 2026
+                </span>
               </h1>
-              <p className="text-xl md:text-2xl font-semibold mb-6 text-accent">
-                Pakistan&apos;s Real-Money Gaming APK 2026
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base md:mt-5 md:text-lg">
+                VH777 is a mobile lobby for Pakistani players who want slots, cards, fishing, mini
+                games and sports in one wallet. Register or play, fund with EasyPaisa QR, JazzCash
+                or PK wallet, then withdraw after binding a receiving account. This guide covers
+                the trusted path, login, payments and safety checks for adults 18+.
               </p>
-              <p className="text-lg text-gray-300 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-                Slots, cards, crash titles, and sports markets with JazzCash &amp; EasyPaisa wallets —
-                download the official GoGame APK only from the button below.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center lg:items-start justify-center lg:justify-start mb-8">
-                <DownloadButton size="lg" label="DOWNLOAD GOGAME" />
+              <div className="mt-5 flex flex-wrap items-center gap-3 md:mt-7">
+                <Link
+                  href={ROUTES.register}
+                  className="inline-flex h-12 items-center justify-center rounded-full bg-accent px-7 text-sm font-extrabold uppercase tracking-wide text-[#0a1f1c] hover:brightness-105"
+                >
+                  Register
+                </Link>
+                <a
+                  href={DOWNLOAD_APP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Play ${BRAND_NAME}`}
+                  className="inline-flex h-12 items-center justify-center rounded-full border border-line bg-secondary px-7 text-sm font-bold text-ink hover:border-accent hover:text-accent"
+                >
+                  Play
+                </a>
               </div>
-              <div className="grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+              <div className="mt-5 grid max-w-lg grid-cols-3 gap-2 sm:gap-3 md:mt-7">
                 {[
-                  { n: APP_SIZE, l: 'App Size' },
-                  { n: APP_OS, l: 'Android' },
-                  { n: '18+', l: 'Players Only' },
+                  { n: 'PKR', l: 'Local wallets' },
+                  { n: '5.0+', l: 'Android' },
+                  { n: '18+', l: 'Players only' },
                 ].map((s) => (
-                  <div key={s.l} className="text-center lg:text-left">
-                    <div className="text-2xl font-bold text-accent">{s.n}</div>
-                    <div className="text-sm text-gray-400">{s.l}</div>
+                  <div
+                    key={s.l}
+                    className="rounded-2xl border border-line bg-secondary px-2 py-3 text-center shadow-sm md:py-4"
+                  >
+                    <div className="text-xl font-extrabold text-ink md:text-2xl">{s.n}</div>
+                    <div className="mt-1 text-xs text-muted md:text-sm">{s.l}</div>
                   </div>
                 ))}
               </div>
-              <p className="text-sm text-gray-500 mt-4">*Available for Android devices</p>
             </div>
-            <div className="flex-shrink-0">
-              <div className="relative w-[260px] h-[460px] md:w-[300px] md:h-[520px] rounded-2xl overflow-hidden border border-gray-800 shadow-[0_20px_60px_rgba(0,0,0,0.5)]">
+
+            <div className="order-1 flex justify-center lg:order-2 lg:justify-end">
+              <div className="rounded-[1.75rem] bg-white p-3 shadow-[0_12px_32px_rgba(27,31,26,0.12)] md:p-4">
                 <Image
-                  src="/gogame-lobby-v2.webp"
-                  alt="GoGame lobby — official APK preview on gogame-pk.pk"
-                  fill
-                  className="object-cover object-top"
+                  src={HOME_LOGO_PATH}
+                  alt="VH777 official game logo"
+                  width={360}
+                  height={360}
+                  className="h-28 w-28 rounded-[1.35rem] object-contain sm:h-44 sm:w-44 md:h-64 md:w-64 lg:h-72 lg:w-72"
                   priority
-                  fetchPriority="high"
-                  sizes="300px"
+                  unoptimized
                 />
               </div>
             </div>
@@ -276,70 +261,78 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* App info */}
-      <section className="py-10 px-4 bg-secondary/40">
+      <section className="py-10 px-4 bg-secondary">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-2xl md:text-3xl font-bold text-white text-center mb-6">
-            GoGame Download Info
+          <h2 className="text-2xl md:text-3xl font-bold text-ink text-center mb-6">
+            VH777 Download Info
           </h2>
-          <div className="overflow-x-auto rounded-xl border border-gray-800">
+          <dl className="overflow-hidden rounded-xl border border-line md:hidden">
+            {appInfo.map((row, i) => (
+              <div key={row.label} className={`px-4 py-3 ${i % 2 === 0 ? 'bg-primary' : 'bg-secondary'}`}>
+                <dt className="text-sm font-semibold text-accent">{row.label}</dt>
+                <dd className="mt-1 text-ink">{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="hidden overflow-x-auto rounded-xl border border-line md:block">
             <table className="w-full text-left">
               <tbody>
                 {appInfo.map((row, i) => (
                   <tr key={row.label} className={i % 2 === 0 ? 'bg-primary' : 'bg-secondary'}>
-                    <th className="py-3 px-4 md:px-6 text-accent font-semibold w-1/3">{row.label}</th>
-                    <td className="py-3 px-4 md:px-6 text-white">{row.value}</td>
+                    <th className="w-1/3 px-6 py-3 font-semibold text-accent">{row.label}</th>
+                    <td className="px-6 py-3 text-ink">{row.value}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <div className="text-center mt-6">
-            <DownloadButton label="DOWNLOAD GOGAME APK" />
-          </div>
+          <p className="mt-4 text-center text-sm text-gray-500">
+            Limits, bonus tiles and payment buttons can change. Always confirm the live screen before you pay.
+          </p>
+          <ActionPair className="mt-6" />
         </div>
       </section>
 
-      {/* Overview — thorough homepage content */}
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">What is GoGame?</h2>
-          <div className="space-y-4 text-lg text-gray-300 leading-relaxed">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">What is VH777 Game?</h2>
+          <div className="space-y-4 text-lg text-muted leading-relaxed">
             <p>
               <Link href="/" className="text-accent hover:underline font-semibold">
-                GoGame
+                VH777
               </Link>{' '}
-              (also searched as Go Game) is a Pakistan-focused real-money gaming APK that puts slots,
-              poker-style cards, crash games, mini titles, and sports markets into one mobile lobby.
-              Players register with a +92 phone number, verify with OTP, then manage balance in PKR.
+              is a mobile gaming lobby that Pakistani players open for short sessions across several
+              categories. The side menu groups titles under Hot, Slot, Cards, Mini Games, Fishing,
+              Lottery and Sports, with Offer Center tiles for Event, Mission, Spins and VIP.
             </p>
             <p>
-              Unlike thin competitor pages that only say “earn real cash,” this guide explains the
-              flows Pakistani searchers actually ask for: how to install the APK, complete GoGame
-              login, deposit via JazzCash or EasyPaisa (including QR + TID), withdraw to a wallet in
-              your own name, and claim check-in or first-deposit offers without treating bonuses as
-              guaranteed income.
+              Most Pakistan search results for vh777 are short APK directory pages. They often mix
+              this Pakistan build with unrelated Bangladesh casino sites that use bKash, Nagad and
+              taka. Those pages do not match the screens in this guide. The VH777 lobby shown here
+              uses PKR, EasyPaisa QR, JazzCash, PK wallet, and receiving accounts labelled PKpay,
+              EasyPaisa, JazzCash and Bank (PKR).
             </p>
             <p>
-              {SITE_DOMAIN} is the official informational hub for safe download, registration,
-              deposits, withdrawals, and reward terms — with responsible play for adults 18+ only.
+              {SITE_DOMAIN} is an independent guide. It explains how to download VH777, create an
+              account, log in, deposit, read bonus rules, and request a withdrawal. It does not
+              operate the games, hold player balances, or promise winnings.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
+      <section className="py-12 md:py-16 px-4 bg-secondary">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            Why Players Search GoGame in Pakistan
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">
+            Why people search VH777 in Pakistan
           </h2>
-          <ul className="space-y-3 text-lg text-gray-300">
+          <ul className="space-y-3 text-lg text-muted">
             {[
-              'Local payments: JazzCash, EasyPaisa, and bank channels for deposits and withdrawals in PKR.',
-              'Game mix: Aviator-style crash, JILI slots, cards, and sports tiles in one lobby.',
-              'Reward stack: 7-day check-in streaks, first-deposit boosts, VIP tasks, and invite campaigns.',
-              'Mobile-first APK sized for mid-range Android phones on 3G/4G or Wi‑Fi.',
-              'Account tools: wallet, Promo tab, Message Center, and receiving-account binding.',
+              'Download intent: VH777 APK, VH777 Game download, and latest 2026 install steps.',
+              'Account intent: VH777 register, VH777 login, forgot password, and referral code at sign-up.',
+              'Payment intent: deposit with EasyPaisa or JazzCash, and withdraw to a wallet or bank in PKR.',
+              'Trust intent: VH777 review, and whether VH777 is real or fake before installing an APK.',
+              'Offer intent: registration gift, first deposit bonus, lucky draw, lucky wheel and invite rewards.',
             ].map((item) => (
               <li key={item} className="flex gap-3">
                 <span className="text-accent font-bold">✓</span>
@@ -352,230 +345,277 @@ export default function HomePage() {
 
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">How to Start with GoGame</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">How to start with VH777</h2>
           <ol className="space-y-4">
             {[
-              `Open ${SITE_DOMAIN} and tap Download for the official APK / register link.`,
-              'Allow install from that source if Android asks, open the APK, and finish setup.',
-              'Launch GoGame and register with your mobile number (OTP) or log in with password.',
-              'Open Promo / Activity to claim check-in, first-deposit, or invite rewards shown.',
-              'Optional: deposit via JazzCash or EasyPaisa (enter TID when the QR flow asks), then pick a game.',
-              'Play responsibly (18+) and withdraw only when turnover and wallet rules are met.',
+              `Open ${SITE_DOMAIN} and tap Download VH777. Android users install the app; iPhone users add it to the Home Screen.`,
+              'Register with a phone number or profile, a password, and the 18+ confirmation. Or log in if you already have an account.',
+              'Check the lobby, task center and offer tiles before you deposit. Campaign amounts change.',
+              'If you choose to add funds, open Deposit, select EasyPaisa QR, JazzCash or PK wallet, and pay only the details shown in the app.',
+              'Before a cashout, set the withdrawal password, bind your own receiving account, and clear the remaining turnover shown on the withdraw screen.',
+              'Keep play inside a budget you can afford to lose. Stop if it stops being entertainment.',
             ].map((step, i) => (
-              <li key={step} className="flex gap-4 bg-secondary rounded-xl p-4 border border-gray-800">
-                <span className="flex-shrink-0 w-8 h-8 rounded-full bg-accent text-primary font-bold flex items-center justify-center">
+              <li key={step} className="flex gap-4 bg-secondary rounded-xl p-4 border border-line">
+                <span className="flex-shrink-0 w-8 h-8 rounded-full bg-accent text-ink font-bold flex items-center justify-center">
                   {i + 1}
                 </span>
-                <span className="text-gray-300 leading-relaxed">{step}</span>
+                <span className="text-muted leading-relaxed">{step}</span>
               </li>
             ))}
           </ol>
-          <div className="mt-8 text-center">
-            <DownloadButton size="lg" label="DOWNLOAD GOGAME NOW" />
-          </div>
+          <ActionPair className="mt-8" />
+          <p className="text-center mt-4">
+            <Link href={ROUTES.download} className="text-accent hover:underline font-semibold">
+              Full install guide
+            </Link>
+          </p>
         </div>
       </section>
 
-      {/* Rewards — SERP/content gap vs thin competitor pages */}
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
+      <section className="py-12 md:py-16 px-4 bg-secondary">
         <div className="container mx-auto max-w-5xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-4">
-            GoGame Bonuses, Check-in & VIP
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-4">
+            VH777 games inside the lobby
           </h2>
-          <p className="text-gray-300 text-center max-w-2xl mx-auto mb-10">
-            Top ranking pages mention “daily bonuses” vaguely. Here is what players actually look for
-            inside GoGame Promo and wallet screens. Bonuses are not free cash; wagering and expiry
-            rules apply.
+          <p className="text-muted text-center max-w-2xl mx-auto mb-10">
+            The menu screenshot is the reliable catalog list. Competitor pages sometimes add titles
+            that are not visible here. Use the categories the app actually shows.
+          </p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              { title: 'Hot', text: 'The default shelf for titles the lobby is pushing right now.' },
+              { title: 'Slot', text: 'Reel games opened from the Slot tile. Results are chance-based.' },
+              { title: 'Cards', text: 'Card tables grouped together so you can switch without leaving the app.' },
+              { title: 'Mini Games', text: 'Short rounds for players who want a quick session.' },
+              { title: 'Fishing', text: 'Arcade fishing titles listed beside the other lobby categories.' },
+              { title: 'Lottery & Sports', text: 'Lottery-style games and a Sports tile sit in the same menu.' },
+            ].map((item) => (
+              <article key={item.title} className="bg-secondary rounded-xl border border-line p-5">
+                <h3 className="text-lg font-bold text-accent mb-2">{item.title}</h3>
+                <p className="text-muted text-sm leading-relaxed">{item.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="text-muted text-center max-w-3xl mx-auto mt-8 leading-relaxed">
+            The lobby screenshot also shows tiles such as Fortune Gems 3, plus Offer Center buttons
+            for Event, Mission, Spins and VIP. Other VH777 pages list Super Ace, Aviator, Teen Patti
+            or PSL match betting as if they were confirmed on this build. Open the category in the
+            app before you treat a title as available.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 md:py-16 px-4">
+        <div className="container mx-auto max-w-5xl">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-4">
+            VH777 bonuses, lucky draw and invite rewards
+          </h2>
+          <p className="text-muted text-center max-w-2xl mx-auto mb-10">
+            These offers appear on real app screens. Treat every figure as a campaign display, not
+            guaranteed cash. Turnover rules decide whether bonus funds can be withdrawn.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
               {
-                title: 'First Deposit Boost',
-                text: 'Deposit presets often show bonus amounts when a first-top-up event is live.',
-                img: '/gogame-deposit.webp',
-                alt: 'GoGame deposit screen with first-top-up bonus amounts',
+                title: 'Registration gift',
+                text: 'After a successful register, the app can show a first-deposit gift and a Deposit Now button.',
+                img: '/VH777-game-registration-bonus.webp',
+                alt: 'VH777 registration bonus popup with first deposit offer',
               },
               {
-                title: '7-Day Check-in Streak',
-                text: 'Login streaks and limited check-in pots appear on lobby banners when active.',
-                img: '/gogame-lobby-v2.webp',
-                alt: 'GoGame lobby banner showing check-in streak promotion',
+                title: 'Task center',
+                text: 'New-member tasks include sign up, mobile SMS verification, and saving a desktop shortcut.',
+                img: '/VH777-game-task-center.webp',
+                alt: 'VH777 task center with sign up, SMS verification and desktop shortcut tasks',
               },
               {
-                title: 'VIP Deposit Tasks',
-                text: 'Climb VIP levels with deposit and play tasks shown in the VIP panel.',
-                img: '/gogame-vip.webp',
-                alt: 'GoGame VIP panel with deposit tasks',
+                title: 'Download gift',
+                text: 'A download prompt can advertise an instant gift and a daily gift pack. Read the live terms before you treat it as balance.',
+                img: '/VH777-game-download-app-bonus.webp',
+                alt: 'VH777 download app bonus popup',
               },
               {
-                title: 'Promo Campaigns',
-                text: 'Open the Promo tab for time-limited offers and reward feedback notices.',
-                img: '/gogame-bonus-v2.webp',
-                alt: 'GoGame promo and bonus campaigns screen',
+                title: 'Lucky draw',
+                text: 'Lucky Draw chests show prize amounts after a draw. A result on screen is not a withdrawal.',
+                img: '/VH777-game-lucky-draw.webp',
+                alt: 'VH777 lucky draw result screen',
               },
               {
-                title: 'Invite Friends',
-                text: 'Share your referral link and track invites — rewards need qualifying activity.',
-                img: '/gogame-support.webp',
-                alt: 'GoGame support and invite tools',
+                title: 'Invite wheel',
+                text: 'The invite panel shows free draws, an invitation code, and subordinates. Rewards depend on qualifying activity.',
+                img: '/VH777-game-invite-bonus-wheel.webp',
+                alt: 'VH777 invite bonus wheel with invitation code',
               },
               {
-                title: 'Wallet Safety',
-                text: 'Bind EasyPaisa, JazzCash, or bank in your own name before requesting cashouts.',
-                img: '/gogame-withdraw.webp',
-                alt: 'GoGame withdraw receiving accounts for JazzCash and EasyPaisa',
+                title: 'Mission lucky wheel',
+                text: 'Lucky points come from weekly deposit missions. Silver Wheel needs a points balance before a draw.',
+                img: '/VH777-game-lucky-wheel.webp',
+                alt: 'VH777 mission lucky wheel with deposit missions',
               },
             ].map((item) => (
               <article
                 key={item.title}
-                className="flex items-start gap-3 bg-primary rounded-xl border border-gray-800 p-3 md:p-4"
+                className="flex items-start gap-3 bg-secondary rounded-xl border border-line p-3 md:p-4"
               >
-                <div className="relative w-20 h-32 md:w-24 md:h-40 flex-shrink-0 rounded-lg overflow-hidden border border-gray-700">
-                  <Image
-                    src={item.img}
-                    alt={item.alt}
-                    fill
-                    className="object-cover object-top"
-                    sizes="96px"
-                  />
+                <div className="relative w-20 h-32 md:w-24 md:h-40 flex-shrink-0 rounded-lg overflow-hidden border border-line">
+                  <Image src={item.img} alt={item.alt} fill className="object-cover object-top" sizes="96px" />
                 </div>
                 <div className="min-w-0 flex-1 pt-1">
-                  <h3 className="text-base md:text-lg font-bold text-accent mb-1.5 leading-snug">
-                    {item.title}
-                  </h3>
-                  <p className="text-gray-300 text-sm leading-relaxed">{item.text}</p>
+                  <h3 className="text-base md:text-lg font-bold text-accent mb-1.5 leading-snug">{item.title}</h3>
+                  <p className="text-muted text-sm leading-relaxed">{item.text}</p>
                 </div>
               </article>
             ))}
           </div>
           <p className="text-center mt-8">
-            <Link
-              href="/blog/gogame-welcome-bonus-guide"
-              className="text-accent hover:underline font-semibold"
-            >
-              Full GoGame bonus & VIP guide →
+            <Link href={ROUTES.bonus} className="text-accent hover:underline font-semibold">
+              VH777 bonus and referral guide →
             </Link>
           </p>
         </div>
       </section>
 
-      {/* Payments — competitor gap: TID / QR detail */}
-      <section className="py-12 md:py-16 px-4">
+      <section className="py-12 md:py-16 px-4 bg-secondary">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-            JazzCash & EasyPaisa on GoGame
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">
+            EasyPaisa, JazzCash and PK wallet on VH777
           </h2>
-          <div className="space-y-4 text-lg text-gray-300 leading-relaxed">
+          <div className="space-y-4 text-lg text-muted leading-relaxed">
             <p>
-              Pakistani players search heavily for <strong className="text-white">GoGame JazzCash</strong>{' '}
-              and <strong className="text-white">GoGame EasyPaisa</strong>. Online deposit channels
-              often use QR or wallet transfer: you pay the amount shown, then paste the correct
-              11-digit TID so the balance can credit.
+              The deposit screen lists <strong className="text-ink">EasyPaisa QR</strong>,{' '}
+              <strong className="text-ink">JazzCash</strong> and{' '}
+              <strong className="text-ink">PK wallet</strong>. Amount tiles run from Rs 100 to Rs
+              50,000, and the custom field repeats that range. Some method cards show a small +1%
+              badge when that promotion is on.
             </p>
             <p>
-              Before any transfer: confirm the recipient details shown in-app, save the transaction
-              ID, never share your PIN or OTP, and ignore anyone who asks for an extra “tax” or
-              “release” payment on WhatsApp.
+              Withdrawals use a separate receiving-account list: PKpay wallet, EasyPaisa, JazzCash
+              and Bank (PKR). Add the account before you request cash. The name and number should
+              belong to you.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-6 mt-8">
             <Link
-              href="/deposit-money-in-gogame"
-              className="bg-secondary rounded-xl p-6 border border-gray-800 hover:border-accent block"
+              href={ROUTES.deposit}
+              className="bg-secondary rounded-xl p-6 border border-line hover:border-accent block"
             >
-              <h3 className="text-xl font-bold text-accent mb-2">Deposit Guide</h3>
-              <p className="text-gray-300 text-sm">
-                Step-by-step JazzCash & EasyPaisa top-ups, QR/TID tips, and delayed-credit help.
+              <h3 className="text-xl font-bold text-accent mb-2">Deposit money in VH777</h3>
+              <p className="text-muted text-sm">
+                Method cards, amount limits, first-deposit promotion, and what to do if credit is delayed.
               </p>
             </Link>
             <Link
-              href="/withdraw-money-from-gogame"
-              className="bg-secondary rounded-xl p-6 border border-gray-800 hover:border-accent block"
+              href={ROUTES.withdraw}
+              className="bg-secondary rounded-xl p-6 border border-line hover:border-accent block"
             >
-              <h3 className="text-xl font-bold text-accent mb-2">Withdraw Guide</h3>
-              <p className="text-gray-300 text-sm">
-                Bind your wallet, meet turnover, and cash out safely without scam fees.
+              <h3 className="text-xl font-bold text-accent mb-2">Withdraw money from VH777</h3>
+              <p className="text-muted text-sm">
+                Withdrawal password, receiving account, remaining turnover, and scam-fee warnings.
               </p>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Screenshots */}
-      <section className="py-12 md:py-16 bg-secondary/30 overflow-hidden">
+      <section className="py-12 md:py-16 bg-secondary overflow-hidden">
         <div className="container mx-auto px-4 mb-10">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-3">
-            GoGame App Screenshots
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-3">
+            VH777 app screenshots
           </h2>
-          <p className="text-gray-300 text-center max-w-2xl mx-auto mb-8">
-            Browse lobby, deposit, promos, and support screens before you install. Register &amp; login
-            screens are shown on the account guide.
+          <p className="text-muted text-center max-w-2xl mx-auto mb-8">
+            Lobby, deposit, register, login, withdraw, lucky wheel and support screens from the Pakistan build.
           </p>
         </div>
         <ScreenshotGallery shots={screenshots} />
       </section>
 
-      {/* Features */}
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-5xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-10">
-            Top Features of GoGame
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-10">
+            VH777 account tools players actually use
           </h2>
           <div className="grid md:grid-cols-2 gap-5">
-            {features.map((f, i) => (
-              <div key={f.title} className="bg-secondary rounded-xl p-6 border border-gray-800">
+            {[
+              {
+                title: 'Register and login',
+                text: 'Both screens accept a phone number or profile plus a password. Register asks you to confirm the password and the 18+ user agreement. Login offers Remember password, Forgot Password and Google quick login.',
+              },
+              {
+                title: 'Message Center',
+                text: 'Support, Notice and Marquee sit in one inbox. 24/7 customer service chat is the place for deposit or cashout tickets. Prefer that chat over random WhatsApp numbers.',
+              },
+              {
+                title: 'Withdrawal password',
+                text: 'The app asks for a separate 6-digit withdrawal password before funds can move. Keep it different from the login password and do not share it.',
+              },
+              {
+                title: 'Turnover lock',
+                text: 'The withdraw page can show Withdrawable 0.00 while Remaining Turnover is still open. Valid bets may take about 10 minutes to count.',
+              },
+            ].map((f, i) => (
+              <div key={f.title} className="bg-secondary rounded-xl p-6 border border-line">
                 <h3 className="text-xl font-bold text-accent mb-2">
                   {i + 1}. {f.title}
                 </h3>
-                <p className="text-gray-300 leading-relaxed">{f.text}</p>
+                <p className="text-muted leading-relaxed">{f.text}</p>
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Pros / cons */}
-      <section className="py-12 md:py-16 px-4 bg-secondary/30">
-        <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-10">
-            GoGame Pros & Cons
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-primary rounded-xl p-6 border border-gray-800">
-              <h3 className="text-xl font-bold text-accent mb-4">Pros</h3>
-              <ul className="space-y-2 text-gray-300 text-sm">
-                <li>• Mobile lobby with slots, cards, crash, and sports-style tiles</li>
-                <li>• JazzCash, EasyPaisa, and bank wallet flows for Pakistan</li>
-                <li>• Check-in streaks, first-deposit, VIP, and invite campaigns</li>
-                <li>• Lightweight APK and OTP phone registration</li>
-                <li>• In-app Message Center for deposit and cashout questions</li>
-              </ul>
-            </div>
-            <div className="bg-primary rounded-xl p-6 border border-gray-800">
-              <h3 className="text-xl font-bold text-accent mb-4">Cons</h3>
-              <ul className="space-y-2 text-gray-300 text-sm">
-                <li>• Real-money play always risks financial loss</li>
-                <li>• Bonuses usually carry wagering and expiry rules</li>
-                <li>• Features and payment options can change by version</li>
-                <li>• Withdrawal speed depends on verification and rules</li>
-                <li>• APKs from random sites may be fake or unsafe</li>
-              </ul>
-            </div>
+          <div className="flex flex-wrap gap-4 justify-center mt-8">
+            <Link href={ROUTES.register} className="text-accent hover:underline font-semibold">
+              VH777 register steps →
+            </Link>
+            <Link href={ROUTES.login} className="text-accent hover:underline font-semibold">
+              VH777 login steps →
+            </Link>
           </div>
         </div>
       </section>
 
-      {/* Safety */}
+      <section className="py-12 md:py-16 px-4 bg-secondary">
+        <div className="container mx-auto max-w-4xl">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-10">VH777 pros and cons</h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-secondary rounded-xl p-6 border border-line">
+              <h3 className="text-xl font-bold text-accent mb-4">Pros</h3>
+              <ul className="space-y-2 text-muted text-sm">
+                <li>• One lobby for slots, cards, mini games, fishing, lottery and sports</li>
+                <li>• Pakistan payment labels: EasyPaisa, JazzCash, PK wallet and bank</li>
+                <li>• Phone or profile login, plus a separate withdrawal password</li>
+                <li>• In-app Message Center with cashout and reload FAQs</li>
+                <li>• iPhone users can add the web app to the Home Screen</li>
+              </ul>
+            </div>
+            <div className="bg-secondary rounded-xl p-6 border border-line">
+              <h3 className="text-xl font-bold text-accent mb-4">Cons</h3>
+              <ul className="space-y-2 text-muted text-sm">
+                <li>• Real-money games can lose the full amount you deposit</li>
+                <li>• Bonus tiles and gift amounts change and usually need turnover</li>
+                <li>• Not listed on Google Play or the Apple App Store</li>
+                <li>• Withdrawal stays locked until betting tasks and review are done</li>
+                <li>• Lookalike sites and modified APKs are common for this brand name</li>
+              </ul>
+            </div>
+          </div>
+          <p className="text-center mt-8">
+            <Link href={ROUTES.review} className="text-accent hover:underline font-semibold">
+              Read the VH777 Game review 2026 →
+            </Link>
+          </p>
+        </div>
+      </section>
+
       <section className="py-12 md:py-16 px-4">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Stay Safe on GoGame</h2>
-          <ul className="space-y-3 text-gray-300">
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6">Stay safe on VH777</h2>
+          <ul className="space-y-3 text-muted">
             {[
-              `Download only via ${SITE_DOMAIN} — ignore random Telegram/WhatsApp APK links.`,
-              'Never share password, OTP, or JazzCash / EasyPaisa PIN with anyone.',
-              'Withdraw only to a wallet registered in your own name.',
-              'Treat gaming as entertainment; set a budget and stop when it is gone.',
-              'Adults 18+ only. If play stops being fun, take a break and seek help.',
+              `Start from ${SITE_DOMAIN} and the download button on this site. Ignore APK files sent on WhatsApp, Telegram or random Facebook pages.`,
+              'Never share your login password, withdrawal password, SMS code, or wallet PIN.',
+              'Pay only the account or QR shown inside the VH777 deposit screen.',
+              'Withdraw only to EasyPaisa, JazzCash, PKpay or a bank account in your own name.',
+              'No one from support should ask you to pay a tax, unlock fee or release charge to receive a withdrawal.',
+              'Adults 18+ only. Set a loss limit before the first deposit.',
             ].map((item) => (
               <li key={item} className="flex gap-3">
                 <span className="text-accent font-bold">•</span>
@@ -584,40 +624,41 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="mt-6">
-            <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
-              Is GoGame safe & legal in Pakistan? →
+            <Link href={ROUTES.safety} className="text-accent hover:underline">
+              Is VH777 real or fake in Pakistan? →
             </Link>
           </p>
         </div>
       </section>
 
-      {/* FAQ */}
       <section className="py-12 md:py-16 px-4 overflow-visible">
         <div className="container mx-auto max-w-3xl overflow-visible">
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-10">
-            Frequently Asked Questions
+          <h2 className="text-3xl md:text-4xl font-bold text-ink text-center mb-10">
+            VH777 frequently asked questions
           </h2>
           <FaqList faqs={faqs} />
           <p className="text-center text-gray-500 text-sm mt-8">
-            Need help? Visit{' '}
+            Need help with this guide? Visit{' '}
             <Link href="/contact-us" className="text-accent hover:underline">
               Contact Us
             </Link>{' '}
-            or use the in-app Message Center.
+            or use the in-app Message Center for account and payment issues.
           </p>
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="py-14 px-4 bg-secondary/40">
+      <section className="py-14 px-4 bg-secondary">
         <div className="container mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Play GoGame?</h2>
-          <p className="text-gray-300 mb-8">
-            Get the official APK from {SITE_DOMAIN} — play responsibly, 18+ only.
+          <h2 className="text-3xl md:text-4xl font-bold text-ink mb-4">Ready to open VH777?</h2>
+          <p className="text-muted mb-8">
+            Register on VH777 or play from {SITE_DOMAIN}. Adults 18+ only.
           </p>
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center justify-center">
-            <DownloadButton size="lg" label="DOWNLOAD GOGAME APK" />
-          </div>
+          <ActionPair />
+          <p className="mt-4">
+            <Link href={ROUTES.login} className="text-accent hover:underline font-semibold">
+              Already registered? VH777 login
+            </Link>
+          </p>
         </div>
       </section>
     </>

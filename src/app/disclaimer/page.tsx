@@ -12,11 +12,11 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   keywords: [
-    'GoGame disclaimer',
+    'VH777 disclaimer',
     'legal disclaimer',
     'responsible gaming',
     'gaming risk warning',
-    'GoGame 18+',
+    'VH777 18+',
   ],
   openGraph: {
     title: TITLE,
@@ -61,14 +61,14 @@ export default function Disclaimer() {
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Disclaimer</h1>
-            <p className="text-lg text-gray-400">
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-ink">Disclaimer</h1>
+            <p className="text-lg text-muted">
               Please read this disclaimer carefully before using our website
             </p>
           </div>
 
           <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
-            <div className="bg-primary border-l-4 border-accent p-6 mb-8 rounded-r-lg">
+            <div className="bg-[#eef8df] border-l-4 border-accent p-6 mb-8 rounded-r-lg">
               <div className="flex items-start">
                 <svg
                   className="w-6 h-6 text-accent mr-3 flex-shrink-0 mt-1"
@@ -84,7 +84,7 @@ export default function Disclaimer() {
                 </svg>
                 <div>
                   <h2 className="text-xl font-bold text-accent mb-2">18+ Only. Important Notice</h2>
-                  <p className="text-gray-300 mb-0">
+                  <p className="text-muted mb-0">
                     {BRAND_NAME} is for adults aged 18 and over. By using this website you agree to the
                     terms below.
                   </p>
@@ -92,7 +92,7 @@ export default function Disclaimer() {
               </div>
             </div>
 
-            <div className="space-y-6 text-gray-300">
+            <div className="space-y-6 text-muted">
               <p className="text-lg leading-relaxed">
                 The information on this website ({SITE_DOMAIN}) about{' '}
                 <Link href="/" className="text-accent hover:underline font-semibold">
@@ -103,9 +103,9 @@ export default function Disclaimer() {
                 payments, and we do not encourage anyone to gamble.
               </p>
 
-              <div className="bg-primary rounded-xl p-6 border border-accent">
-                <h2 className="text-2xl font-bold mb-4 text-white">Important Warnings</h2>
-                <ul className="space-y-3 text-gray-300">
+              <div className="bg-secondary rounded-xl p-6 border border-accent">
+                <h2 className="text-2xl font-bold mb-4 text-ink">Important Warnings</h2>
+                <ul className="space-y-3 text-muted">
                   <li className="flex items-start">
                     <span className="text-accent mr-2 font-bold">•</span>
                     <span>
@@ -137,9 +137,9 @@ export default function Disclaimer() {
                 </ul>
               </div>
 
-              <div className="bg-primary rounded-xl p-6 border border-red-500/40">
-                <h2 className="text-2xl font-bold mb-4 text-red-400">No Liability</h2>
-                <p className="text-gray-300 leading-relaxed mb-0">
+              <div className="bg-secondary rounded-xl p-6 border border-red-500/40">
+                <h2 className="text-2xl font-bold mb-4 text-red-700">No Liability</h2>
+                <p className="text-muted leading-relaxed mb-0">
                   We are <strong>not responsible</strong> for any loss, damage or legal issue resulting
                   from your use of the {BRAND_NAME} app or any third-party platform, payment provider or
                   link mentioned on this site. Content is provided &quot;as is&quot; without warranties of
@@ -147,13 +147,13 @@ export default function Disclaimer() {
                 </p>
               </div>
 
-              <div className="bg-primary rounded-xl p-6 border border-gray-700">
-                <h2 className="text-2xl font-bold mb-4 text-white">Responsible Gaming</h2>
-                <p className="text-gray-300 leading-relaxed mb-4">
+              <div className="bg-secondary rounded-xl p-6 border border-line">
+                <h2 className="text-2xl font-bold mb-4 text-ink">Responsible Gaming</h2>
+                <p className="text-muted leading-relaxed mb-4">
                   Any action you take based on our content is <strong>strictly at your own risk</strong>.
                   We encourage every reader to:
                 </p>
-                <ul className="space-y-2 text-gray-300">
+                <ul className="space-y-2 text-muted">
                   {responsibleTips.map((tip) => (
                     <li key={tip} className="flex items-start">
                       <span className="text-accent mr-2">✓</span>
@@ -163,26 +163,26 @@ export default function Disclaimer() {
                 </ul>
               </div>
 
-              <div className="bg-primary rounded-xl p-6 border border-gray-700">
-                <h2 className="text-2xl font-bold mb-4 text-white">Scams and Fake Apps</h2>
-                <p className="text-gray-300 leading-relaxed mb-0">
+              <div className="bg-secondary rounded-xl p-6 border border-line">
+                <h2 className="text-2xl font-bold mb-4 text-ink">Scams and Fake Apps</h2>
+                <p className="text-muted leading-relaxed mb-0">
                   Scammers impersonate gaming apps and support teams. Never pay a &quot;release fee&quot;
                   or &quot;tax&quot; to withdraw, never install an APK sent by a stranger, and only trust
                   the official download link on this site. See our{' '}
-                  <Link href="/withdraw-money-from-gogame" className="text-accent hover:underline">
+                  <Link href="/withdraw-money-from-vh777" className="text-accent hover:underline">
                     withdraw guide
                   </Link>{' '}
                   and{' '}
-                  <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
+                  <Link href="/blog/is-vh777-real-or-fake" className="text-accent hover:underline">
                     safety guide
                   </Link>
                   .
                 </p>
               </div>
 
-              <div className="bg-primary rounded-xl p-6 border border-gray-700">
-                <h2 className="text-2xl font-bold mb-4 text-white">Trademarks &amp; Third Parties</h2>
-                <p className="text-gray-300 leading-relaxed mb-0">
+              <div className="bg-secondary rounded-xl p-6 border border-line">
+                <h2 className="text-2xl font-bold mb-4 text-ink">Trademarks &amp; Third Parties</h2>
+                <p className="text-muted leading-relaxed mb-0">
                   All product names, logos and trademarks, including JazzCash, EasyPaisa and BlueStacks,
                   belong to their respective owners. Mentioning them does not imply endorsement or
                   partnership. Third-party links are provided for convenience and we do not control their
@@ -191,14 +191,14 @@ export default function Disclaimer() {
               </div>
             </div>
 
-            <div className="mt-12 p-6 bg-primary rounded-xl border-2 border-accent">
-              <h2 className="text-2xl font-bold mb-4 text-white">Questions?</h2>
-              <p className="text-gray-300 mb-4">
+            <div className="mt-12 p-6 bg-secondary rounded-xl border-2 border-accent">
+              <h2 className="text-2xl font-bold mb-4 text-ink">Questions?</h2>
+              <p className="text-muted mb-4">
                 If you have questions about this disclaimer, visit our contact page.
               </p>
               <Link
                 href="/contact-us"
-                className="inline-block bg-accent hover:bg-accent/90 text-primary font-bold py-3 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="inline-block bg-accent hover:bg-accent/90 text-ink font-bold py-3 px-6 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Contact Us
               </Link>

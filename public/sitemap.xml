@@ -1,151 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gogame-pk.pk/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <mobile:mobile/>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-hero-logo.webp</image:loc>
-      <image:title>GoGame Official Logo</image:title>
-      <image:caption>GoGame gaming APK Pakistan</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/download-gogame</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/download-vh777</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <mobile:mobile/>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-register.webp</image:loc>
-      <image:title>GoGame Register Screen</image:title>
-      <image:caption>Download and register GoGame on Android</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/deposit-money-in-gogame</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/vh777-register</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <mobile:mobile/>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit.webp</image:loc>
-      <image:title>GoGame Deposit Screen</image:title>
-      <image:caption>Deposit in GoGame with JazzCash or EasyPaisa</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/withdraw-money-from-gogame</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/vh777-login</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <mobile:mobile/>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-withdraw.webp</image:loc>
-      <image:title>GoGame Withdraw Screen</image:title>
-      <image:caption>Withdraw from GoGame to JazzCash or EasyPaisa</image:caption>
-    </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/gogame-for-pc</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/deposit-money-in-vh777</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/about-us</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/withdraw-money-from-vh777</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/about-us</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/blog</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/blog/gogame-app-review-2026</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/blog/vh777-game-review-2026</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/blog/how-to-download-install-gogame-apk-pakistan</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/blog/is-vh777-real-or-fake</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/blog/create-gogame-account-and-login</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/blog/vh777-bonus-referral-guide</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/blog/gogame-deposit-jazzcash-easypaisa-guide</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <mobile:mobile/>
-  </url>
-  <url>
-    <loc>https://gogame-pk.pk/blog/gogame-withdraw-money-guide</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <mobile:mobile/>
-  </url>
-  <url>
-    <loc>https://gogame-pk.pk/blog/gogame-welcome-bonus-guide</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <mobile:mobile/>
-  </url>
-  <url>
-    <loc>https://gogame-pk.pk/blog/is-gogame-safe-legal-pakistan</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <mobile:mobile/>
-  </url>
-  <url>
-    <loc>https://gogame-pk.pk/blog/how-to-use-gogame-app-pakistan-guide</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <mobile:mobile/>
-  </url>
-  <url>
-    <loc>https://gogame-pk.pk/contact-us</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/contact-us</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/privacy</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <mobile:mobile/>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/disclaimer</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://vh777.org.pk/disclaimer</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <mobile:mobile/>
   </url>
 </urlset>

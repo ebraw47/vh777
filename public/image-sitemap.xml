@@ -2,126 +2,101 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://gogame-pk.pk/</loc>
+    <loc>https://vh777.org.pk/</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-hero-logo.webp</image:loc>
-      <image:title>GoGame Hero Logo</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Hero Logo</image:caption>
+      <image:loc>https://vh777.org.pk/vh777-logo.webp</image:loc>
+      <image:title>VH777 Logo</image:title>
+      <image:caption>VH777 logo for vh777.org.pk</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-lobby-v2.webp</image:loc>
-      <image:title>GoGame Lobby</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Lobby</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-vip.webp</image:loc>
-      <image:title>GoGame Vip</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Vip</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-bonus-v2.webp</image:loc>
-      <image:title>GoGame Bonus</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Bonus</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/feature/og-image.webp</image:loc>
-      <image:title>GoGame Social Preview</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Social Preview</image:caption>
+      <image:loc>https://vh777.org.pk/VH777-game-menu.webp</image:loc>
+      <image:title>VH777 Lobby</image:title>
+      <image:caption>VH777 lobby menu</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/download-gogame</loc>
+    <loc>https://vh777.org.pk/download-vh777</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-register.webp</image:loc>
-      <image:title>GoGame Register</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Register</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-login.webp</image:loc>
-      <image:title>GoGame Login</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Login</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-lobby-v2.webp</image:loc>
-      <image:title>GoGame Lobby</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Lobby</image:caption>
+      <image:loc>https://vh777.org.pk/vh777-ios-install.webp</image:loc>
+      <image:title>VH777 iPhone Install</image:title>
+      <image:caption>VH777 Add to Home Screen steps</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/deposit-money-in-gogame</loc>
+    <loc>https://vh777.org.pk/vh777-register</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit.webp</image:loc>
-      <image:title>GoGame Deposit</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-1.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 1</image:title>
-      <image:caption>Copy receiving account for GoGame EasyPaisa deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-2.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 2</image:title>
-      <image:caption>EasyPaisa Send Money for GoGame deposit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-3.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 3</image:title>
-      <image:caption>Choose easypaisa Transfer</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-4.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 4</image:title>
-      <image:caption>Paste receiving account in EasyPaisa</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-5.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 5</image:title>
-      <image:caption>Confirm recipient and amount</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-6.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 6</image:title>
-      <image:caption>Copy EasyPaisa Transaction ID</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-7.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 7</image:title>
-      <image:caption>Paste TID in GoGame</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-8.webp</image:loc>
-      <image:title>GoGame Deposit Guide Step 8</image:title>
-      <image:caption>Confirm TID before submit</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-deposit-guide-final.webp</image:loc>
-      <image:title>GoGame Deposit Guide Final</image:title>
-      <image:caption>GoGame deposit order submitted</image:caption>
+      <image:loc>https://vh777.org.pk/VH777-game-register.webp</image:loc>
+      <image:title>VH777 Register</image:title>
+      <image:caption>VH777 register form</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/withdraw-money-from-gogame</loc>
+    <loc>https://vh777.org.pk/vh777-login</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-withdraw.webp</image:loc>
-      <image:title>GoGame Withdraw</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Withdraw</image:caption>
+      <image:loc>https://vh777.org.pk/VH777-game-login.webp</image:loc>
+      <image:title>VH777 Login</image:title>
+      <image:caption>VH777 login form</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/gogame-for-pc</loc>
+    <loc>https://vh777.org.pk/deposit-money-in-vh777</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-hero-logo.webp</image:loc>
-      <image:title>GoGame Hero Logo</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Hero Logo</image:caption>
+      <image:loc>https://vh777.org.pk/VH777-game-deposit.webp</image:loc>
+      <image:title>VH777 Deposit</image:title>
+      <image:caption>VH777 deposit methods</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://gogame-pk.pk/contact-us</loc>
+    <loc>https://vh777.org.pk/withdraw-money-from-vh777</loc>
     <image:image>
-      <image:loc>https://gogame-pk.pk/gogame-support.webp</image:loc>
-      <image:title>GoGame Support</image:title>
-      <image:caption>GoGame Pakistan APK: GoGame Support</image:caption>
+      <image:loc>https://vh777.org.pk/VH777-game-withdrawal.webp</image:loc>
+      <image:title>VH777 Withdraw</image:title>
+      <image:caption>VH777 withdrawal screen</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://vh777.org.pk/VH777-game-receiving-account.webp</image:loc>
+      <image:title>VH777 Receiving Account</image:title>
+      <image:caption>VH777 cashout accounts</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/contact-us</loc>
+    <image:image>
+      <image:loc>https://vh777.org.pk/VH777-game-message-center.webp</image:loc>
+      <image:title>VH777 Support</image:title>
+      <image:caption>VH777 message center</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/blog/vh777-game-review-2026</loc>
+    <image:image>
+      <image:loc>https://vh777.org.pk/VH777-game-menu.webp</image:loc>
+      <image:title>VH777 Review</image:title>
+      <image:caption>VH777 lobby used in the review</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/blog/is-vh777-real-or-fake</loc>
+    <image:image>
+      <image:loc>https://vh777.org.pk/VH777-game-login.webp</image:loc>
+      <image:title>VH777 Login Check</image:title>
+      <image:caption>VH777 login screen for safety checks</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/blog/vh777-bonus-referral-guide</loc>
+    <image:image>
+      <image:loc>https://vh777.org.pk/VH777-game-invite-bonus-wheel.webp</image:loc>
+      <image:title>VH777 Invite Wheel</image:title>
+      <image:caption>VH777 referral and invite wheel</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vh777.org.pk/blog</loc>
+    <image:image>
+      <image:loc>https://vh777.org.pk/feature/og-image.webp</image:loc>
+      <image:title>VH777 Blog</image:title>
+      <image:caption>VH777 guides</image:caption>
     </image:image>
   </url>
 </urlset>

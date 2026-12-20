@@ -12,17 +12,17 @@ import {
 
 const PAGE_URL = `${SITE_URL}/about-us`;
 const TITLE = `About ${BRAND_NAME}: Pakistan Gaming APK Guide`;
-const DESCRIPTION = `Learn about ${BRAND_NAME} on ${SITE_DOMAIN}: independent guides for download, JazzCash & EasyPaisa deposits, withdrawals and safe play for adults 18+ in Pakistan.`;
+const DESCRIPTION = `Learn about ${BRAND_NAME} on ${SITE_DOMAIN}: independent guides for download, register, login, EasyPaisa and JazzCash deposits, withdrawals and safe play for adults 18+ in Pakistan.`;
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | ${BRAND_NAME}` },
   description: DESCRIPTION,
   keywords: [
-    'about GoGame',
-    'GoGame Pakistan',
-    'GoGame APK guide',
-    'GoGame support',
-    'gogame-pk.pk',
+    'about VH777',
+    'VH777 Pakistan',
+    'VH777 guide',
+    'VH777 support',
+    'vh777.org.pk',
   ],
   robots: {
     index: true,
@@ -87,7 +87,7 @@ export default function AboutPage() {
       name: BRAND_NAME,
       url: SITE_URL,
       logo: `${SITE_URL}${LOGO_PATH}`,
-      description: `${BRAND_NAME} guide site for Pakistan: download, JazzCash and EasyPaisa deposits and withdrawals, and responsible play for adults 18+.`,
+      description: `${BRAND_NAME} guide site for Pakistan: download, register, login, EasyPaisa and JazzCash deposits and withdrawals, and responsible play for adults 18+.`,
       areaServed: { '@type': 'Country', name: 'Pakistan' },
     },
   };
@@ -103,7 +103,7 @@ export default function AboutPage() {
       <div className="container mx-auto">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-ink">
               About <span className="text-accent">{BRAND_NAME}</span>
             </h1>
           </div>
@@ -126,7 +126,7 @@ export default function AboutPage() {
                 </Link>
               </div>
               <div className="w-full md:w-2/3 md:pl-4">
-                <p className="text-lg text-gray-300 leading-relaxed mb-6">
+                <p className="text-lg text-muted leading-relaxed mb-6">
                   Welcome to{' '}
                   <Link href="/" className="text-accent hover:underline font-semibold">
                     {SITE_DOMAIN}
@@ -135,12 +135,12 @@ export default function AboutPage() {
                   <Link href="/" className="text-accent hover:underline font-semibold">
                     {BRAND_NAME}
                   </Link>
-                  , a real-money gaming app used by players in Pakistan with JazzCash and EasyPaisa wallets.
-                  We explain how to download it safely, fund your wallet, cash out and stay protected.
+                  , a mobile gaming lobby used in Pakistan with EasyPaisa, JazzCash and PK wallet payments.
+                  We explain how to download it, register, log in, fund the wallet, cash out and stay protected.
                 </p>
-                <p className="text-lg text-gray-300 leading-relaxed">
+                <p className="text-lg text-muted leading-relaxed">
                   Ready to start? Begin with our{' '}
-                  <Link href="/download-gogame" className="text-accent hover:underline font-semibold">
+                  <Link href="/download-vh777" className="text-accent hover:underline font-semibold">
                     install guide
                   </Link>
                   .
@@ -150,8 +150,8 @@ export default function AboutPage() {
           </div>
 
           <div className="bg-accent rounded-2xl shadow-xl p-8 md:p-12 mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-primary text-center">Our Aim</h2>
-            <p className="text-lg md:text-xl text-primary leading-relaxed text-center">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-ink text-center">Our Aim</h2>
+            <p className="text-lg md:text-xl text-ink leading-relaxed text-center">
               To give players accurate, up-to-date and honest information about {BRAND_NAME}, so you can
               make informed choices, avoid scams and play responsibly. Questions? Visit our{' '}
               <Link href="/contact-us" className="underline font-semibold">
@@ -163,20 +163,20 @@ export default function AboutPage() {
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {values.map((v) => (
-              <div key={v.title} className="bg-secondary rounded-xl p-6 border border-gray-800">
+              <div key={v.title} className="bg-secondary rounded-xl p-6 border border-line">
                 <h3 className="text-xl font-bold text-accent mb-3">{v.title}</h3>
-                <p className="text-gray-300 text-sm leading-relaxed">{v.text}</p>
+                <p className="text-muted text-sm leading-relaxed">{v.text}</p>
               </div>
             ))}
           </div>
 
           <div className="bg-secondary rounded-2xl shadow-xl p-8 mb-12 border-l-4 border-accent">
-            <h2 className="text-2xl font-bold mb-3 text-white">What we are and are not</h2>
-            <p className="text-gray-300 leading-relaxed mb-3">
+            <h2 className="text-2xl font-bold mb-3 text-ink">What we are and are not</h2>
+            <p className="text-muted leading-relaxed mb-3">
               This website provides general information and guides. Online gaming rules in Pakistan can be
               complex, so you are responsible for checking the laws that apply to you.
             </p>
-            <p className="text-gray-300 leading-relaxed">
+            <p className="text-muted leading-relaxed">
               Read our <Link href="/disclaimer" className="text-accent hover:underline">disclaimer</Link> and{' '}
               <Link href="/privacy" className="text-accent hover:underline">privacy policy</Link>. If gaming
               stops being fun, take a break and talk to someone you trust.
@@ -184,13 +184,13 @@ export default function AboutPage() {
           </div>
 
           <div className="bg-secondary rounded-2xl shadow-xl p-8 text-center">
-            <h2 className="text-2xl font-bold mb-4 text-white">Have Questions?</h2>
-            <p className="text-gray-300 mb-6 text-lg">
+            <h2 className="text-2xl font-bold mb-4 text-ink">Have Questions?</h2>
+            <p className="text-muted mb-6 text-lg">
               Our team is happy to help with questions about {BRAND_NAME}.
             </p>
             <Link
               href="/contact-us"
-              className="inline-block bg-accent hover:bg-accent/90 text-primary font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+              className="inline-block bg-accent hover:bg-accent/90 text-ink font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
             >
               Contact Us
             </Link>

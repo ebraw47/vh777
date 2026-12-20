@@ -17,17 +17,17 @@ type BlogArticleProps = {
 };
 
 const proseClasses = [
-  'text-gray-300 leading-relaxed text-base md:text-lg',
+  'text-muted leading-relaxed text-base md:text-lg',
   '[&_p]:mb-5',
-  '[&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:font-bold [&_h2]:text-white [&_h2]:mt-12 [&_h2]:mb-4',
+  '[&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:font-bold [&_h2]:text-ink [&_h2]:mt-12 [&_h2]:mb-4',
   '[&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-accent [&_h3]:mt-8 [&_h3]:mb-3',
   '[&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-6 [&_ul]:space-y-2',
   '[&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-6 [&_ol]:space-y-3',
   '[&_a]:text-accent [&_a]:font-semibold [&_a:hover]:underline',
-  '[&_strong]:text-white',
+  '[&_strong]:text-ink',
   '[&_table]:w-full [&_table]:text-left [&_table]:text-sm [&_table]:md:text-base',
-  '[&_th]:py-3 [&_th]:px-3 [&_th]:text-accent [&_th]:border-b [&_th]:border-gray-700',
-  '[&_td]:py-3 [&_td]:px-3 [&_td]:border-b [&_td]:border-gray-800 [&_td]:align-top',
+  '[&_th]:py-3 [&_th]:px-3 [&_th]:text-accent [&_th]:border-b [&_th]:border-line',
+  '[&_td]:py-3 [&_td]:px-3 [&_td]:border-b [&_td]:border-line [&_td]:align-top',
 ].join(' ');
 
 export function Callout({
@@ -44,7 +44,7 @@ export function Callout({
   return (
     <aside className={`bg-secondary border-l-4 ${border} rounded-r-xl p-5 md:p-6 my-8`}>
       <p className={`font-bold text-lg mb-2 ${heading}`}>{title}</p>
-      <div className="text-gray-300 [&_p:last-child]:mb-0 [&_ul]:mb-0">{children}</div>
+      <div className="text-muted [&_p:last-child]:mb-0 [&_ul]:mb-0">{children}</div>
     </aside>
   );
 }
@@ -60,7 +60,7 @@ export function Figure({
 }) {
   return (
     <figure className="my-8 mx-auto max-w-[260px]">
-      <div className="rounded-xl overflow-hidden border border-gray-700 bg-secondary">
+      <div className="rounded-xl overflow-hidden border border-line bg-secondary">
         <Image
           src={src}
           alt={alt}
@@ -70,14 +70,14 @@ export function Figure({
           className="w-full h-auto"
         />
       </div>
-      <figcaption className="text-sm text-gray-400 text-center mt-3">{caption}</figcaption>
+      <figcaption className="text-sm text-muted text-center mt-3">{caption}</figcaption>
     </figure>
   );
 }
 
 export function TableWrap({ children }: { children: ReactNode }) {
   return (
-    <div className="overflow-x-auto bg-secondary rounded-xl border border-gray-800 my-8 p-2">
+    <div className="overflow-x-auto bg-secondary rounded-xl border border-line my-8 p-2">
       {children}
     </div>
   );
@@ -95,24 +95,24 @@ export default function BlogArticle({
 }: BlogArticleProps) {
   return (
     <div className="min-h-screen bg-primary">
-      <header className="bg-secondary border-b border-gray-800 py-10 md:py-14">
+      <header className="bg-secondary border-b border-line py-10 md:py-14">
         <div className="container mx-auto px-4 max-w-4xl">
-          <nav aria-label="Breadcrumb" className="text-sm text-gray-400 mb-6">
+          <nav aria-label="Breadcrumb" className="text-sm text-muted mb-6">
             <Link href="/" className="hover:text-accent">Home</Link>
             <span className="mx-2">/</span>
             <Link href="/blog" className="hover:text-accent">Blog</Link>
             <span className="mx-2">/</span>
-            <span className="text-gray-300">{title}</span>
+            <span className="text-muted">{title}</span>
           </nav>
           <div className="flex flex-col md:flex-row gap-8 items-center">
             <div className="flex-1">
-              <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">{title}</h1>
-              <p className="text-lg text-gray-300 mb-4">{subtitle}</p>
-              <p className="text-sm text-gray-400">
+              <h1 className="text-3xl md:text-4xl font-bold text-ink mb-4">{title}</h1>
+              <p className="text-lg text-muted mb-4">{subtitle}</p>
+              <p className="text-sm text-muted">
                 {published} &bull; {readTime} &bull; By {BRAND_NAME} Team
               </p>
             </div>
-            <div className="w-40 md:w-48 shrink-0 rounded-xl overflow-hidden border border-gray-700">
+            <div className="w-40 md:w-48 shrink-0 rounded-xl overflow-hidden border border-line">
               <Image
                 src={heroImage}
                 alt={heroAlt}
@@ -130,8 +130,8 @@ export default function BlogArticle({
       <article className="container mx-auto px-4 max-w-3xl py-10 md:py-14">
         <div className={proseClasses}>{children}</div>
 
-        <section className="mt-14 bg-secondary border border-gray-800 rounded-2xl p-6 md:p-8">
-          <h2 className="text-xl md:text-2xl font-bold text-white mb-4">Related guides</h2>
+        <section className="mt-14 bg-secondary border border-line rounded-2xl p-6 md:p-8">
+          <h2 className="text-xl md:text-2xl font-bold text-ink mb-4">Related guides</h2>
           <ul className="grid sm:grid-cols-2 gap-3">
             {related.map((r) => (
               <li key={r.href}>

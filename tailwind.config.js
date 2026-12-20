@@ -11,10 +11,12 @@ module.exports = {
         sans: ['var(--font-poppins)', 'Poppins', 'system-ui', 'sans-serif'],
       },
       colors: {
-        // Deep near-black matched to GoGame app chrome
-        primary: '#050805',
-        secondary: '#0c140c',
-        accent: '#A8E63A',
+        primary: '#f3f4f6',
+        secondary: '#ffffff',
+        accent: '#8CFF2A',
+        ink: '#1b1f1a',
+        muted: '#5b6358',
+        line: '#e2e6df',
       },
     },
   },

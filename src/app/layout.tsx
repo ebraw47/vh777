@@ -6,8 +6,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DeferredStyles from "@/components/DeferredStyles";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
+import StickyActions from "@/components/StickyActions";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
-import { BRAND_NAME, FACEBOOK_URL, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
+import { BRAND_NAME, LOGO_PATH, SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -21,7 +22,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#050805",
+  themeColor: "#f3f4f6",
   viewportFit: "cover",
   interactiveWidget: "resizes-visual",
 };
@@ -29,22 +30,23 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "GoGame Pakistan Free Download Official APK 2026",
-    template: "%s | GoGame"
+    default: "VH777 APK Download Pakistan 2026",
+    template: "%s | VH777",
   },
-  description: "GoGame 2026 — Download GoGame APK for Android. Slots, cards, VIP & check-in rewards, JazzCash & EasyPaisa deposits and withdrawals in Pakistan.",
+  description:
+    "VH777 Game APK download for Pakistan. Register, login, deposit with EasyPaisa, JazzCash and PK wallet, and withdraw in PKR. Guide on vh777.org.pk. 18+ only.",
   keywords: [
-    "GoGame",
-    "GoGame APK",
-    "GoGame download",
-    "GoGame Pakistan",
-    "Go Game",
-    "GoGame JazzCash",
-    "GoGame EasyPaisa",
-    "GoGame 2026",
-    "gogame-pk.pk"
+    "vh777",
+    "VH777",
+    "VH777 game",
+    "VH777 APK",
+    "VH777 download",
+    "VH777 Pakistan",
+    "VH777 login",
+    "VH777 register",
+    "vh777.org.pk",
   ],
-  authors: [{ name: "GoGame Team" }],
+  authors: [{ name: "VH777 Guide" }],
   creator: BRAND_NAME,
   publisher: BRAND_NAME,
   robots: {
@@ -53,24 +55,22 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: 'any' },
-      { url: '/favicon-16x16.png', type: 'image/png', sizes: '16x16' },
-      { url: '/favicon-32x32.png', type: 'image/png', sizes: '32x32' },
-      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
-      { url: '/icon-512.png', type: 'image/png', sizes: '512x512' },
-      { url: LOGO_PATH, type: 'image/webp', sizes: '512x512' },
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+      { url: LOGO_PATH, type: "image/webp", sizes: "512x512" },
     ],
-    apple: [
-      { url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
-    ],
-    shortcut: '/favicon.ico',
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    shortcut: "/favicon.ico",
   },
   verification: {
     google: "8a7c21f6e90a89ef",
@@ -79,43 +79,31 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "GoGame Pakistan Free Download Official APK 2026",
-    description: "Download GoGame APK. Play slots & cards, claim check-in rewards, deposit via JazzCash & EasyPaisa.",
+    title: "VH777 APK Download Pakistan 2026",
+    description:
+      "Download VH777, register or log in, and follow EasyPaisa, JazzCash and PK wallet deposit and withdraw steps.",
     url: SITE_URL,
     siteName: BRAND_NAME,
-    locale: "en_US",
+    locale: "en_PK",
     type: "website",
     images: [
       {
         url: `${SITE_URL}/feature/og-image.webp`,
-        width: 512,
-        height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
+        width: 1200,
+        height: 630,
+        alt: "VH777 APK Download Pakistan",
       },
-      {
-        url: `${SITE_URL}/feature/og-image-square.webp`,
-        width: 512,
-        height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
-      }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GoGame Pakistan Free Download Official APK 2026",
-    description: "Download GoGame APK. Slots, cards, check-in rewards, JazzCash & EasyPaisa.",
-    images: [
-      {
-        url: `${SITE_URL}/feature/twitter-card.webp`,
-        width: 512,
-        height: 512,
-        alt: "GoGame - Official Gaming APK Pakistan",
-      }
-    ],
+    title: "VH777 APK Download Pakistan 2026",
+    description: "VH777 Game guide for Pakistan: download, login, deposit and withdraw.",
+    images: [`${SITE_URL}/feature/twitter-card.webp`],
   },
   applicationName: BRAND_NAME,
   category: "Gaming",
-  classification: "Real-Money Gaming Platform Pakistan",
+  classification: "VH777 Game Guide Pakistan",
 };
 
 export default function RootLayout({
@@ -127,32 +115,32 @@ export default function RootLayout({
     <html lang="en" className={poppins.variable} suppressHydrationWarning>
       <head>
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="geo.region" content="PK" />
         <meta name="geo.placename" content="Pakistan" />
-        <link rel="icon" href="/favicon.svg?v=7" type="image/svg+xml" />
-        <link rel="icon" href="/favicon.ico?v=7" sizes="any" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=7" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=7" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7" sizes="180x180" />
-        <link rel="shortcut icon" href="/favicon.ico?v=7" />
+        <link rel="icon" href="/favicon.svg?v=9" type="image/svg+xml" />
+        <link rel="icon" href="/favicon.ico?v=9" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=9" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=9" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9" sizes="180x180" />
+        <link rel="shortcut icon" href="/favicon.ico?v=9" />
 
         <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        
+
         <Script id="deferred-manifest" strategy="lazyOnload">
           {`(function(){var l=document.createElement('link');l.rel='manifest';l.href='/manifest.json';document.head.appendChild(l);})();`}
         </Script>
-        {typeof process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID === 'string' &&
-         process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
-         !/^G-XXXXXXXXXX$/i.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID) && (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
-              strategy="lazyOnload"
-            />
-            <Script id="google-analytics" strategy="lazyOnload">
-              {`
+        {typeof process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID === "string" &&
+          process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
+          !/^G-XXXXXXXXXX$/i.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID) && (
+            <>
+              <Script
+                src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
+                strategy="lazyOnload"
+              />
+              <Script id="google-analytics" strategy="lazyOnload">
+                {`
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
@@ -162,31 +150,27 @@ export default function RootLayout({
                   transport_type: 'beacon'
                 });
               `}
-            </Script>
-          </>
-        )}
+              </Script>
+            </>
+          )}
       </head>
       <body
-        className={`${poppins.className} antialiased bg-primary text-white min-h-screen flex flex-col`}
+        className={`${poppins.className} antialiased bg-primary text-ink min-h-screen flex flex-col pb-[calc(6.75rem+env(safe-area-inset-bottom))]`}
         style={{
-          backgroundImage:
-            "radial-gradient(circle at 15% 10%, rgba(168, 230, 58, 0.07) 0%, transparent 42%), radial-gradient(circle at 85% 0%, rgba(20, 80, 30, 0.18) 0%, transparent 45%)",
-          backgroundAttachment: "fixed",
           minHeight: "100vh",
-          backgroundColor: "#050805",
+          backgroundColor: "#f3f4f6",
         }}
         suppressHydrationWarning
       >
         <div className="stars-bg fixed inset-0 z-0 opacity-20"></div>
         <Header />
-        <main className="flex-grow relative z-10">
-        {children}
-        </main>
+        <main className="flex-grow relative z-10">{children}</main>
         <DeferredStyles />
         <Footer />
+        <StickyActions />
         <ScrollToTopWrapper />
         <WebVitalsTracker />
-        
+
         <Script
           id="organization-schema"
           type="application/ld+json"
@@ -195,26 +179,26 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               "@id": `${SITE_URL}/#organization`,
-              "name": BRAND_NAME,
-              "url": SITE_URL,
-              "logo": {
+              name: BRAND_NAME,
+              url: SITE_URL,
+              logo: {
                 "@type": "ImageObject",
-                "url": `${SITE_URL}${LOGO_PATH}`,
-                "width": 512,
-                "height": 512
+                url: `${SITE_URL}${LOGO_PATH}`,
+                width: 512,
+                height: 512,
               },
-              "description": "GoGame is Pakistan's real-money gaming APK with slots, cards, check-in rewards, VIP tasks, and JazzCash & EasyPaisa deposits and withdrawals.",
-              "areaServed": { "@type": "Country", "name": "Pakistan", "alternateName": "PK" },
-              "contactPoint": {
+              description:
+                "VH777 Pakistan guide for APK download, register, login, EasyPaisa and JazzCash deposits, and PKR withdrawals. Adults 18+.",
+              areaServed: { "@type": "Country", name: "Pakistan", alternateName: "PK" },
+              contactPoint: {
                 "@type": "ContactPoint",
-                "contactType": "Customer Support",
-                "email": SUPPORT_EMAIL,
-                "url": `${SITE_URL}/contact-us`,
-                "areaServed": "PK",
-                "availableLanguage": ["English", "Urdu"]
+                contactType: "Customer Support",
+                email: SUPPORT_EMAIL,
+                url: `${SITE_URL}/contact-us`,
+                areaServed: "PK",
+                availableLanguage: ["English", "Urdu"],
               },
-              "sameAs": [FACEBOOK_URL]
-            })
+            }),
           }}
         />
       </body>

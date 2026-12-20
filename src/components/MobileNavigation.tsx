@@ -1,12 +1,13 @@
 'use client';
 
 import { useState, useEffect, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
-import DownloadButton from '@/components/DownloadButton';
-import { APP_OS, APP_SIZE, BRAND_NAME, HEADER_LOGO_PATH, SITE_DOMAIN } from '@/lib/constants';
+import ActionPair from '@/components/ActionPair';
+import { APP_OS, APP_SIZE, BRAND_NAME, HEADER_LOGO_PATH, ROUTES, SITE_DOMAIN } from '@/lib/constants';
 
 type NavItem = {
   href: string;
@@ -31,7 +32,7 @@ const MAIN_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/download-gogame',
+    href: ROUTES.download,
     label: 'Download',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -43,7 +44,25 @@ const MAIN_LINKS: NavItem[] = [
 
 const GUIDE_LINKS: NavItem[] = [
   {
-    href: '/deposit-money-in-gogame',
+    href: ROUTES.register,
+    label: 'VH777 Register',
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
+      </svg>
+    ),
+  },
+  {
+    href: ROUTES.login,
+    label: 'VH777 Login',
+    icon: (
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15m3 0 3-3m0 0-3-3m3 3H9" />
+      </svg>
+    ),
+  },
+  {
+    href: ROUTES.deposit,
     label: 'Deposit Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -52,20 +71,11 @@ const GUIDE_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/withdraw-money-from-gogame',
+    href: ROUTES.withdraw,
     label: 'Withdraw Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.375M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z" />
-      </svg>
-    ),
-  },
-  {
-    href: '/gogame-for-pc',
-    label: 'PC Version',
-    icon: (
-      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" />
       </svg>
     ),
   },
@@ -130,12 +140,12 @@ function NavSection({
                 href={item.href}
                 onClick={onNavigate}
                 className={`flex items-center gap-4 px-1 py-3.5 transition-colors group ${
-                  isActive ? 'text-accent' : 'text-white hover:text-accent'
+                  isActive ? 'text-accent' : 'text-ink hover:text-accent'
                 }`}
               >
                 <span
                   className={`transition-colors flex-shrink-0 ${
-                    isActive ? 'text-accent' : 'text-gray-400 group-hover:text-accent'
+                    isActive ? 'text-accent' : 'text-muted group-hover:text-accent'
                   }`}
                 >
                   {item.icon}
@@ -175,7 +185,7 @@ export default function MobileNavigation() {
 
   if (!mounted) {
     return (
-      <div className="md:hidden">
+      <div className="lg:hidden">
         <button className="flex items-center text-accent p-1" aria-label="Open menu">
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-8 h-8" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
@@ -188,7 +198,7 @@ export default function MobileNavigation() {
   const close = () => setIsOpen(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center text-accent p-1"
@@ -200,28 +210,30 @@ export default function MobileNavigation() {
         </svg>
       </button>
 
-      {isOpen && (
-        <div className="fixed inset-0 z-50 flex flex-col bg-primary">
+      {isOpen && createPortal(
+        <div className="fixed inset-0 z-[70] flex flex-col bg-secondary">
           {/* Header */}
-          <div className="flex justify-between items-center px-5 py-4 border-b border-gray-800/80">
+          <div className="flex justify-between items-center px-5 py-4 border-b border-line/80">
             <Link
               href="/"
               className="shrink-0 flex items-center"
               onClick={close}
               aria-label={`${BRAND_NAME} — ${SITE_DOMAIN}`}
             >
-              <Image
-                src={HEADER_LOGO_PATH}
-                alt={BRAND_NAME}
-                width={190}
-                height={73}
-                className="h-8 w-auto"
-                unoptimized
-              />
+              <span className="inline-flex items-center rounded-lg bg-[#07140f] px-2 py-1">
+                <Image
+                  src={HEADER_LOGO_PATH}
+                  alt={BRAND_NAME}
+                  width={132}
+                  height={40}
+                  className="h-8 w-auto"
+                  unoptimized
+                />
+              </span>
             </Link>
             <button
               onClick={close}
-              className="flex items-center justify-center w-10 h-10 rounded-full bg-secondary text-white hover:bg-gray-800 transition-colors"
+              className="flex items-center justify-center w-10 h-10 rounded-full border border-line bg-primary text-ink hover:bg-line transition-colors"
               aria-label="Close menu"
             >
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-5 h-5" aria-hidden="true">
@@ -240,14 +252,17 @@ export default function MobileNavigation() {
             </nav>
           </div>
 
-          {/* Download CTA */}
-          <div className="px-5 pt-4 pb-8 border-t border-gray-800/80 flex flex-col items-center">
-            <DownloadButton size="sm" label="DOWNLOAD GOGAME" />
+          <div
+            className="px-5 pt-4 border-t border-line/80"
+            style={{ paddingBottom: 'max(1.25rem, env(safe-area-inset-bottom))' }}
+          >
+            <ActionPair className="max-w-none" />
             <p className="text-center text-gray-500 text-xs mt-3">
               {APP_SIZE} · {APP_OS} · 18+ only
             </p>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </div>
   );

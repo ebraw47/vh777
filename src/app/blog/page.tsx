@@ -2,129 +2,58 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { BRAND_NAME, SITE_URL } from '@/lib/constants';
+import { BRAND_NAME, ROUTES, SITE_URL } from '@/lib/constants';
 
-const TITLE = 'GoGame Blog: Guides, Reviews & Payment Help for Pakistan (2026)';
+const TITLE = 'VH777 Blog: Review, Safety and Bonus Guides for Pakistan';
 const DESCRIPTION =
-  'GoGame blog for Pakistan: APK download, account & login, JazzCash/EasyPaisa deposit with TID, withdrawals, welcome bonus, app review, safety and responsible 18+ play.';
+  'VH777 articles based on Pakistan search demand: VH777 Game review 2026, whether VH777 is real or fake, and the bonus, lucky draw and referral guide.';
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  keywords: [
-    'GoGame blog',
-    'GoGame guide',
-    'GoGame review',
-    'GoGame deposit guide',
-    'GoGame withdraw guide',
-    'GoGame bonus',
-    'Go Game Pakistan 2026',
-  ],
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
-  },
+  keywords: ['VH777 blog', 'VH777 review', 'VH777 real or fake', 'VH777 bonus', 'VH777 referral'],
   alternates: { canonical: `${SITE_URL}/blog` },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
     url: `${SITE_URL}/blog`,
     siteName: BRAND_NAME,
-    locale: 'en_US',
     type: 'website',
-    images: [{ url: `${SITE_URL}/gogame-hero-logo.webp`, width: 1200, height: 630, alt: 'GoGame Blog' }],
+    images: [{ url: `${SITE_URL}/feature/og-image.webp`, width: 1200, height: 630, alt: 'VH777 Blog' }],
   },
-  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
 const posts = [
   {
-    slug: 'gogame-app-review-2026',
-    title: 'GoGame App Review 2026',
-    description:
-      'Honest review of features, PKR payments, bonuses, VIP, support, pros and cons for Pakistani Android users.',
-    readTime: '12 min read',
-    img: '/gogame-lobby-v2.webp',
+    slug: 'vh777-game-review-2026',
+    title: 'VH777 Game Review 2026',
+    description: 'Lobby categories, Pakistan payments, account tools, bonuses, pros and cons.',
+    readTime: '11 min read',
+    img: '/VH777-game-menu.webp',
     featured: true,
   },
   {
-    slug: 'how-to-download-install-gogame-apk-pakistan',
-    title: 'How to Download & Install GoGame APK in Pakistan',
-    description: 'Official link, unknown sources, step-by-step install and fixes for common errors.',
+    slug: 'is-vh777-real-or-fake',
+    title: 'Is VH777 Real or Fake in Pakistan?',
+    description: 'APK risk, lookalike sites, withdrawal-fee scams, and what can actually be checked.',
     readTime: '9 min read',
-    img: '/gogame-hero-logo.webp',
+    img: '/VH777-game-message-center.webp',
     featured: false,
   },
   {
-    slug: 'create-gogame-account-and-login',
-    title: 'How to Create a GoGame Account and Login',
-    description: 'Register with your +92 number and OTP, set a password and solve login problems.',
-    readTime: '6 min read',
-    img: '/gogame-register.webp',
-    featured: false,
-  },
-  {
-    slug: 'gogame-deposit-jazzcash-easypaisa-guide',
-    title: 'GoGame Deposit Guide: JazzCash, EasyPaisa & TID',
-    description: 'QR scan, Transaction ID (TID) steps, deposit timing and delayed-credit fixes.',
+    slug: 'vh777-bonus-referral-guide',
+    title: 'VH777 Bonus, Lucky Draw and Referral Guide',
+    description: 'Registration gift, deposit promotions, task center, invite wheel and turnover.',
     readTime: '10 min read',
-    img: '/gogame-deposit.webp',
-    featured: false,
-  },
-  {
-    slug: 'gogame-withdraw-money-guide',
-    title: 'GoGame Withdraw Money Guide',
-    description: 'Cash out to JazzCash, EasyPaisa or bank, plus why withdrawals fail and how to avoid scams.',
-    readTime: '10 min read',
-    img: '/gogame-withdraw.webp',
-    featured: false,
-  },
-  {
-    slug: 'gogame-welcome-bonus-guide',
-    title: 'GoGame Welcome Bonus, 7-Day Check-In, VIP & Referral Guide',
-    description: 'First deposit tiers, login streak, VIP, invite rewards and wagering rules explained.',
-    readTime: '11 min read',
-    img: '/gogame-deposit.webp',
-    featured: false,
-  },
-  {
-    slug: 'is-gogame-safe-legal-pakistan',
-    title: 'Is GoGame Safe and Legal in Pakistan?',
-    description: 'Fake app and scam warnings, honest legal context and responsible 18+ play.',
-    readTime: '11 min read',
-    img: '/gogame-support.webp',
-    featured: false,
-  },
-  {
-    slug: 'how-to-use-gogame-app-pakistan-guide',
-    title: 'How to Use GoGame App in Pakistan: Beginner Guide',
-    description: 'End-to-end walkthrough: download, register, deposit, rewards, support and withdraw.',
-    readTime: '13 min read',
-    img: '/gogame-message-center.webp',
+    img: '/VH777-game-invite-bonus-wheel.webp',
     featured: false,
   },
 ] as const;
 
 const quickGuides = [
-  {
-    href: '/download-gogame',
-    title: 'Download APK',
-    text: 'Install the latest GoGame build on Android.',
-    img: '/gogame-hero-logo.webp',
-  },
-  {
-    href: '/deposit-money-in-gogame',
-    title: 'Deposit Guide',
-    text: 'Add PKR with JazzCash or EasyPaisa.',
-    img: '/gogame-deposit.webp',
-  },
-  {
-    href: '/withdraw-money-from-gogame',
-    title: 'Withdraw Guide',
-    text: 'Cash out to your own wallet or bank.',
-    img: '/gogame-withdraw.webp',
-  },
+  { href: ROUTES.download, title: 'Download VH777', text: 'Android APK and iPhone Home Screen steps.', img: '/vh777-ios-install.webp' },
+  { href: ROUTES.deposit, title: 'Deposit Guide', text: 'EasyPaisa QR, JazzCash and PK wallet.', img: '/VH777-game-deposit.webp' },
+  { href: ROUTES.withdraw, title: 'Withdraw Guide', text: 'Password, receiving account and turnover.', img: '/VH777-game-withdrawal.webp' },
 ] as const;
 
 export default function Blog() {
@@ -137,28 +66,26 @@ export default function Blog() {
         ]}
       />
       <div className="container mx-auto px-4 py-12">
-        <h1 className="text-3xl md:text-4xl font-bold mb-4 text-accent">{BRAND_NAME} Blog</h1>
-        <p className="text-gray-300 mb-4 text-lg max-w-3xl">
-          Guides, payment help and responsible gaming tips for {BRAND_NAME} players in Pakistan: JazzCash,
-          EasyPaisa, bank transfer, PKR and +92 OTP sign-up.
+        <h1 className="text-3xl md:text-4xl font-bold mb-4 text-ink">VH777 Blog</h1>
+        <p className="text-muted mb-4 text-lg max-w-3xl">
+          These articles cover VH777 searches that are not already answered by the download,
+          register, login, deposit and withdraw pages. 18+ only.
         </p>
         <p className="text-sm text-gray-500 mb-10">
-          18+ only. Entertainment purposes. Never share your OTP or PIN, and never pay a &ldquo;release
-          fee&rdquo;. See also our{' '}
-          <Link href="/blog/is-gogame-safe-legal-pakistan" className="text-accent hover:underline">
-            safety and legality guide
-          </Link>
-          .
+          Step-by-step account help lives on{' '}
+          <Link href={ROUTES.register} className="text-accent hover:underline">VH777 register</Link>
+          {' '}and{' '}
+          <Link href={ROUTES.login} className="text-accent hover:underline">VH777 login</Link>.
         </p>
 
         <section className="mb-14">
-          <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Quick Guides</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-6">Quick Guides</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {quickGuides.map((g) => (
               <Link
                 key={g.href}
                 href={g.href}
-                className="bg-primary rounded-xl overflow-hidden border border-gray-800 hover:border-accent group block"
+                className="bg-secondary rounded-xl overflow-hidden border border-line hover:border-accent group block"
               >
                 <Image
                   src={g.img}
@@ -166,27 +93,27 @@ export default function Blog() {
                   width={720}
                   height={1280}
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="w-full h-48 object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                  className="w-full h-48 object-cover object-top"
                 />
                 <div className="p-5">
-                  <h3 className="text-xl font-bold text-accent mb-2 group-hover:underline">{g.title}</h3>
-                  <p className="text-gray-300 text-sm">{g.text}</p>
+                  <h3 className="text-xl font-bold text-accent mb-2">{g.title}</h3>
+                  <p className="text-muted text-sm">{g.text}</p>
                 </div>
               </Link>
             ))}
           </div>
         </section>
 
-        <h2 className="text-2xl md:text-3xl font-bold text-white mb-6">Articles</h2>
+        <h2 className="text-2xl md:text-3xl font-bold text-ink mb-6">Articles</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {posts.map((post) => (
             <article
               key={post.slug}
-              className={`bg-secondary rounded-lg overflow-hidden hover:shadow-lg transition-all border-2 flex flex-col ${
-                post.featured ? 'border-[#FFA500]' : 'border-gray-700 hover:border-accent'
+              className={`bg-secondary rounded-lg overflow-hidden border-2 flex flex-col ${
+                post.featured ? 'border-accent' : 'border-line hover:border-accent'
               }`}
             >
-              <Link href={`/blog/${post.slug}`} aria-label={post.title}>
+              <Link href={`/blog/${post.slug}`}>
                 <Image
                   src={post.img}
                   alt={post.title}
@@ -197,30 +124,16 @@ export default function Blog() {
                 />
               </Link>
               <div className="px-6 py-6 flex flex-col flex-1">
-                {post.featured && (
-                  <div className="inline-block self-start bg-[#FFA500] text-white text-xs font-bold px-3 py-1 rounded-full mb-3">
-                    FEATURED
-                  </div>
-                )}
-                <h3 className="text-xl font-bold mb-3 text-white">{post.title}</h3>
-                <p className="text-gray-300 mb-4 flex-1">{post.description}</p>
-                <div className="flex items-center gap-2 text-sm text-gray-400 mb-4">
-                  <span>November 2026</span>
-                  <span>&bull;</span>
-                  <span>{post.readTime}</span>
-                </div>
+                <h3 className="text-xl font-bold mb-3 text-ink">{post.title}</h3>
+                <p className="text-muted mb-4 flex-1">{post.description}</p>
+                <p className="text-sm text-muted mb-4">December 2026 · {post.readTime}</p>
                 <Link href={`/blog/${post.slug}`} className="text-accent hover:underline font-semibold">
-                  Read More &rarr;
+                  Read More →
                 </Link>
               </div>
             </article>
           ))}
         </div>
-
-        <p className="mt-12 text-gray-400">
-          Need help? Visit the <Link href="/contact-us" className="text-accent hover:underline">contact page</Link>{' '}
-          or see <Link href="/gogame-for-pc" className="text-accent hover:underline">GoGame for PC</Link>.
-        </p>
       </div>
     </>
   );

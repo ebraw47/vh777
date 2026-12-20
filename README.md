@@ -1,6 +1,6 @@
-# GoGame — Official Pakistan APK Guide
+# VH777 — Pakistan Game Guide
 
-Brand website for **GoGame** at [gogame-pk.pk](https://gogame-pk.pk).
+Brand website for **VH777** at [vh777.org.pk](https://vh777.org.pk).
 
 ## Scripts
 
@@ -12,6 +12,7 @@ npm start
 
 ## Brand
 
-- Site: `https://gogame-pk.pk`
-- Sitemap index: `https://gogame-pk.pk/sitemap-index.xml`
-- Referral / register: set via `NEXT_PUBLIC_DOWNLOAD_URL` (defaults in `src/lib/constants.ts`)
+- Site: `https://vh777.org.pk`
+- Keyword: `vh777`
+- Sitemap index: `https://vh777.org.pk/sitemap-index.xml`
+- Register / play link: set via `NEXT_PUBLIC_DOWNLOAD_URL` (defaults in `src/lib/constants.ts`)

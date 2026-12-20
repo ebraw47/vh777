@@ -1,62 +1,27 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://gogame-pk.pk';
+  const baseUrl = 'https://vh777.org.pk';
 
-  const robotsTxt = `# robots.txt for gogame-pk.pk
+  const robotsTxt = `# robots.txt for vh777.org.pk
 
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Allow: /download-gogame
-Allow: /deposit-money-in-gogame
-Allow: /withdraw-money-from-gogame
-Allow: /gogame-for-pc
+Allow: /download-vh777
+Allow: /vh777-register
+Allow: /vh777-login
+Allow: /deposit-money-in-vh777
+Allow: /withdraw-money-from-vh777
 Allow: /about-us
 Allow: /blog
 Allow: /contact-us
 Allow: /privacy
 Allow: /disclaimer
 
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: cohere-ai
-Disallow: /
-
 User-agent: Googlebot
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
-
-User-agent: Googlebot-Mobile
 Allow: /
 
 User-agent: Bingbot

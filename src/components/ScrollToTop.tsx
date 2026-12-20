@@ -35,7 +35,8 @@ export default function ScrollToTop() {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 z-50 p-3 bg-gradient-to-r from-yellow-500 to-yellow-600 text-gray-900 rounded-full shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 group"
+          className="fixed right-3 z-50 rounded-full bg-accent p-2.5 text-ink shadow-lg transition-transform duration-300 hover:scale-105 md:right-6 md:p-3"
+          style={{ bottom: 'calc(5.75rem + env(safe-area-inset-bottom))' }}
           aria-label="Scroll to top"
         >
           <svg
