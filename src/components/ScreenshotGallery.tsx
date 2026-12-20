@@ -20,12 +20,12 @@ export default function ScreenshotGallery({ shots }: { shots: Shot[] }) {
   };
 
   return (
-    <div className="relative mx-auto max-w-6xl px-12 md:px-16">
+    <div className="relative mx-auto max-w-6xl px-3 md:px-16">
       <button
         type="button"
         onClick={() => scrollByAmount(-1)}
         aria-label="Previous screenshots"
-        className="absolute left-2 top-[42%] z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-lg hover:border-accent md:left-3 md:h-11 md:w-11"
+        className="absolute left-2 top-[42%] z-10 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-lg hover:border-accent md:left-3 md:flex md:h-11 md:w-11"
       >
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5">
           <path fillRule="evenodd" d="M7.72 12.53a.75.75 0 010-1.06l7.5-7.5a.75.75 0 111.06 1.06L9.31 12l6.97 6.97a.75.75 0 11-1.06 1.06l-7.5-7.5z" clipRule="evenodd" />
@@ -61,12 +61,35 @@ export default function ScreenshotGallery({ shots }: { shots: Shot[] }) {
         type="button"
         onClick={() => scrollByAmount(1)}
         aria-label="Next screenshots"
-        className="absolute right-2 top-[42%] z-10 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-lg hover:border-accent md:right-3 md:h-11 md:w-11"
+        className="absolute right-2 top-[42%] z-10 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-lg hover:border-accent md:right-3 md:flex md:h-11 md:w-11"
       >
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5">
           <path fillRule="evenodd" d="M16.28 11.47a.75.75 0 010 1.06l-7.5 7.5a.75.75 0 01-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 011.06-1.06l7.5 7.5z" clipRule="evenodd" />
         </svg>
       </button>
+
+      <div className="mt-3 flex items-center justify-center gap-3 md:hidden">
+        <button
+          type="button"
+          onClick={() => scrollByAmount(-1)}
+          aria-label="Previous screenshots"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-sm"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5" aria-hidden="true">
+            <path fillRule="evenodd" d="M7.72 12.53a.75.75 0 010-1.06l7.5-7.5a.75.75 0 111.06 1.06L9.31 12l6.97 6.97a.75.75 0 11-1.06 1.06l-7.5-7.5z" clipRule="evenodd" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          onClick={() => scrollByAmount(1)}
+          aria-label="Next screenshots"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-secondary text-accent shadow-sm"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-5 w-5" aria-hidden="true">
+            <path fillRule="evenodd" d="M16.28 11.47a.75.75 0 010 1.06l-7.5 7.5a.75.75 0 01-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 011.06-1.06l7.5 7.5z" clipRule="evenodd" />
+          </svg>
+        </button>
+      </div>
     </div>
   );
 }

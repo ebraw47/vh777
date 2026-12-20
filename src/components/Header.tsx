@@ -21,20 +21,20 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-[60] border-b border-line bg-secondary/95 px-4 py-3 backdrop-blur-md md:px-8">
+    <header className="sticky top-0 z-[60] border-b border-line bg-secondary/95 px-4 py-2 backdrop-blur-md md:px-8 md:py-3">
       <div className="container mx-auto flex items-center justify-between">
         <Link
           href="/"
           className="flex shrink-0 items-center"
           aria-label={`${BRAND_NAME} — ${SITE_DOMAIN}`}
         >
-          <span className="inline-flex items-center rounded-lg bg-[#07140f] px-2 py-1">
+          <span className="inline-flex items-center rounded-md bg-[#07140f] px-1.5 py-0.5 md:rounded-lg md:px-2 md:py-1">
             <Image
               src={HEADER_LOGO_PATH}
               alt="VH777"
               width={132}
               height={40}
-              className="h-8 w-auto md:h-9"
+              className="h-6 w-auto md:h-9"
               priority
               unoptimized
             />

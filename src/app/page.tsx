@@ -179,9 +179,9 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      <section className="relative overflow-visible px-3 pb-10 pt-3 md:px-6 md:pb-14 md:pt-5">
+      <section className="relative overflow-visible px-3 pb-3 pt-3 max-md:flex max-md:min-h-[calc(100svh-3.6rem-5.5rem)] max-md:flex-col md:px-6 md:pb-14 md:pt-5">
         <div
-          className="relative overflow-hidden rounded-[1.75rem] border border-line bg-secondary shadow-[0_12px_40px_rgba(27,31,26,0.08)] md:rounded-[2.25rem]"
+          className="relative overflow-hidden rounded-[1.75rem] border border-line bg-secondary shadow-[0_12px_40px_rgba(27,31,26,0.08)] max-md:flex max-md:flex-1 max-md:flex-col md:rounded-[2.25rem]"
           style={{
             background:
               'linear-gradient(135deg, #ffffff 0%, #f7fbef 48%, #eef8df 100%)',
@@ -194,26 +194,45 @@ export default function HomePage() {
                 'radial-gradient(ellipse at 82% 28%, rgba(140,255,42,0.22), transparent 46%), radial-gradient(ellipse at 8% 90%, rgba(47, 125, 10, 0.08), transparent 50%)',
             }}
           />
-          <div className="container relative mx-auto grid items-center gap-5 px-5 py-6 md:gap-8 md:px-10 md:py-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10 lg:py-14">
-            <div className="order-2 max-w-2xl lg:order-1">
-              <h1 className="text-ink">
-                <span className="block text-5xl font-extrabold tracking-tight sm:text-6xl md:text-7xl">
-                  VH777
+          <div className="container relative mx-auto grid items-center gap-4 px-4 py-4 max-md:flex max-md:flex-1 max-md:flex-col max-md:justify-center md:gap-8 md:px-10 md:py-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10 lg:py-14">
+            <div className="max-w-2xl">
+              <div className="flex items-center gap-3 lg:block">
+                <h1 className="min-w-0 flex-1 text-ink">
+                  <span className="block text-4xl font-extrabold tracking-tight sm:text-6xl md:text-7xl">
+                    VH777
+                  </span>
+                  <span className="mt-1 block text-lg font-bold leading-tight sm:mt-3 sm:text-3xl md:text-4xl">
+                    APK Download Pakistan 2026
+                  </span>
+                </h1>
+                <div className="shrink-0 rounded-2xl bg-white p-1.5 shadow-[0_8px_20px_rgba(27,31,26,0.12)] lg:hidden">
+                  <Image
+                    src={HOME_LOGO_PATH}
+                    alt="VH777 official game logo"
+                    width={360}
+                    height={360}
+                    className="h-20 w-20 rounded-xl object-contain sm:h-24 sm:w-24"
+                    priority
+                    unoptimized
+                  />
+                </div>
+              </div>
+              <p className="mt-3 max-w-xl text-sm leading-snug text-muted sm:text-base sm:leading-relaxed md:mt-5 md:text-lg">
+                <span className="md:hidden">
+                  VH777 is a mobile lobby for slots, cards, fishing, mini games and sports. Register
+                  or play, then use EasyPaisa, JazzCash or PK wallet. Adults 18+.
                 </span>
-                <span className="mt-2 block text-2xl font-bold leading-tight sm:mt-3 sm:text-3xl md:text-4xl">
-                  APK Download Pakistan 2026
+                <span className="hidden md:inline">
+                  VH777 is a mobile lobby for Pakistani players who want slots, cards, fishing, mini
+                  games and sports in one wallet. Register or play, fund with EasyPaisa QR, JazzCash
+                  or PK wallet, then withdraw after binding a receiving account. This guide covers
+                  the trusted path, login, payments and safety checks for adults 18+.
                 </span>
-              </h1>
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted sm:text-base md:mt-5 md:text-lg">
-                VH777 is a mobile lobby for Pakistani players who want slots, cards, fishing, mini
-                games and sports in one wallet. Register or play, fund with EasyPaisa QR, JazzCash
-                or PK wallet, then withdraw after binding a receiving account. This guide covers
-                the trusted path, login, payments and safety checks for adults 18+.
               </p>
-              <div className="mt-5 flex flex-wrap items-center gap-3 md:mt-7">
+              <div className="mt-4 grid grid-cols-2 gap-3 md:mt-7 md:flex md:flex-wrap md:items-center">
                 <Link
                   href={ROUTES.register}
-                  className="inline-flex h-12 items-center justify-center rounded-full bg-accent px-7 text-sm font-extrabold uppercase tracking-wide text-[#0a1f1c] hover:brightness-105"
+                  className="inline-flex h-11 items-center justify-center rounded-full bg-accent px-5 text-sm font-extrabold uppercase tracking-wide text-[#0a1f1c] hover:brightness-105 md:h-12 md:px-7"
                 >
                   Register
                 </Link>
@@ -222,12 +241,12 @@ export default function HomePage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Play ${BRAND_NAME}`}
-                  className="inline-flex h-12 items-center justify-center rounded-full border border-line bg-secondary px-7 text-sm font-bold text-ink hover:border-accent hover:text-accent"
+                  className="inline-flex h-11 items-center justify-center rounded-full border border-line bg-secondary px-5 text-sm font-bold text-ink hover:border-accent hover:text-accent md:h-12 md:px-7"
                 >
                   Play
                 </a>
               </div>
-              <div className="mt-5 grid max-w-lg grid-cols-3 gap-2 sm:gap-3 md:mt-7">
+              <div className="mt-3 grid max-w-lg grid-cols-3 gap-2 sm:gap-3 md:mt-7">
                 {[
                   { n: 'PKR', l: 'Local wallets' },
                   { n: '5.0+', l: 'Android' },
@@ -235,23 +254,23 @@ export default function HomePage() {
                 ].map((s) => (
                   <div
                     key={s.l}
-                    className="rounded-2xl border border-line bg-secondary px-2 py-3 text-center shadow-sm md:py-4"
+                    className="rounded-2xl border border-line bg-secondary px-1.5 py-2 text-center shadow-sm md:px-2 md:py-4"
                   >
-                    <div className="text-xl font-extrabold text-ink md:text-2xl">{s.n}</div>
-                    <div className="mt-1 text-xs text-muted md:text-sm">{s.l}</div>
+                    <div className="text-lg font-extrabold text-ink md:text-2xl">{s.n}</div>
+                    <div className="mt-0.5 text-[11px] text-muted md:mt-1 md:text-sm">{s.l}</div>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="order-1 flex justify-center lg:order-2 lg:justify-end">
+            <div className="hidden justify-center lg:flex lg:justify-end">
               <div className="rounded-[1.75rem] bg-white p-3 shadow-[0_12px_32px_rgba(27,31,26,0.12)] md:p-4">
                 <Image
                   src={HOME_LOGO_PATH}
                   alt="VH777 official game logo"
                   width={360}
                   height={360}
-                  className="h-28 w-28 rounded-[1.35rem] object-contain sm:h-44 sm:w-44 md:h-64 md:w-64 lg:h-72 lg:w-72"
+                  className="h-64 w-64 rounded-[1.35rem] object-contain lg:h-72 lg:w-72"
                   priority
                   unoptimized
                 />

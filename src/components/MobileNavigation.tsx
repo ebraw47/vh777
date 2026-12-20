@@ -220,13 +220,13 @@ export default function MobileNavigation() {
               onClick={close}
               aria-label={`${BRAND_NAME} — ${SITE_DOMAIN}`}
             >
-              <span className="inline-flex items-center rounded-lg bg-[#07140f] px-2 py-1">
+              <span className="inline-flex items-center rounded-md bg-[#07140f] px-1.5 py-0.5">
                 <Image
                   src={HEADER_LOGO_PATH}
                   alt={BRAND_NAME}
                   width={132}
                   height={40}
-                  className="h-8 w-auto"
+                  className="h-6 w-auto"
                   unoptimized
                 />
               </span>

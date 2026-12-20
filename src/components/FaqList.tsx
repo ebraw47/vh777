@@ -21,7 +21,7 @@ export default function FaqList({ faqs }: { faqs: FaqItem[] }) {
           >
             <button
               type="button"
-              className="w-full font-semibold text-ink text-left flex justify-between items-center gap-3"
+              className="flex w-full items-center justify-between gap-3 text-left font-semibold text-ink"
               aria-expanded={isOpen}
               onClick={() => setOpenIndex(isOpen ? null : index)}
             >
